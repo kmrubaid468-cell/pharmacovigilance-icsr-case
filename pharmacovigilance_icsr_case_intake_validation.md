@@ -90,3 +90,7 @@ Before forwarding a validated case to Data Entry / Case Processing:
 * **ICH E2B(R3):** Electronic Transmission of Individual Case Safety Reports
 * **EMA GVP Module VI:** Collection, Management and Submission of Reports of Suspected Adverse Reactions to Medicinal Products
 * **FDA 21 CFR 314.80:** Postmarketing Reporting of Adverse Drug Experiences
+
+
+        AUTHOR
+     UBAID AHMAD KHAN 
