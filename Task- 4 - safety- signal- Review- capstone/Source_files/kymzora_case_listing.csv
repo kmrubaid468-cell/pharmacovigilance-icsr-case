@@ -1,0 +1,1265 @@
+case_id,quarter_received,product,dose,event,serious,outcome,age_group,sex,time_to_onset_days,history_gallstones,alcohol_use,with_sulfonylurea,reporter_type
+KYM-10001,2024-Q4,Kymzora,0.5 mg,Fatigue,No,Recovering,45-64,M,108,No,No,Yes,Physician
+KYM-10002,2024-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Unknown,65+,F,,No,Yes,No,Pharmacist
+KYM-10003,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,F,,Unknown,No,No,Consumer
+KYM-10004,2024-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Unknown,45-64,F,14,No,No,No,Consumer
+KYM-10005,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,M,136,No,Unknown,No,Consumer
+KYM-10006,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,65+,M,68,Unknown,No,No,Physician
+KYM-10007,2024-Q4,Kymzora,0.5 mg,Injection site reaction,No,Recovering,65+,F,143,No,No,No,Pharmacist
+KYM-10008,2024-Q4,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,F,199,No,No,No,Physician
+KYM-10009,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,65+,F,35,Unknown,No,No,Physician
+KYM-10010,2024-Q4,Kymzora,0.5 mg,Fatigue,No,Unknown,18-44,F,47,Unknown,Yes,No,Consumer
+KYM-10011,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,F,198,No,No,Yes,Pharmacist
+KYM-10012,2024-Q4,Kymzora,0.5 mg,Fatigue,No,Unknown,18-44,M,86,Unknown,Yes,No,Physician
+KYM-10013,2024-Q4,Kymzora,0.5 mg,Decreased appetite,No,Recovering,65+,F,120,Unknown,No,No,Consumer
+KYM-10014,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,65+,F,30,No,No,Yes,Pharmacist
+KYM-10015,2024-Q4,Kymzora,0.5 mg,Headache,No,Recovered,45-64,F,139,No,Yes,No,Pharmacist
+KYM-10016,2024-Q4,Kymzora,0.5 mg,Diarrhoea,No,Not recovered,45-64,M,147,No,Yes,No,Physician
+KYM-10017,2024-Q4,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,M,39,No,Yes,No,Consumer
+KYM-10018,2024-Q4,Kymzora,0.5 mg,Abdominal pain,No,Recovered,45-64,F,107,Unknown,No,No,Physician
+KYM-10019,2024-Q4,Kymzora,0.5 mg,Abdominal pain,No,Unknown,65+,M,87,Unknown,Yes,No,Consumer
+KYM-10020,2024-Q4,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,M,,Unknown,Yes,No,Pharmacist
+KYM-10021,2024-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,F,40,No,No,No,Physician
+KYM-10022,2024-Q4,Kymzora,0.5 mg,Fatigue,No,Unknown,45-64,F,,Unknown,No,No,Physician
+KYM-10023,2024-Q4,Kymzora,0.5 mg,Abdominal pain,No,Unknown,45-64,F,100,No,No,No,Physician
+KYM-10024,2024-Q4,Kymzora,0.5 mg,Rash,No,Unknown,65+,F,,Unknown,No,No,Physician
+KYM-10025,2024-Q4,Kymzora,0.5 mg,Abdominal pain,No,Recovering,65+,M,161,Unknown,Yes,No,Physician
+KYM-10026,2024-Q4,Kymzora,0.5 mg,Pancreatitis,Yes,Not recovered,45-64,M,41,Yes,No,No,Physician
+KYM-10027,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,M,,Unknown,No,No,Physician
+KYM-10028,2024-Q4,Kymzora,0.5 mg,Headache,No,Recovered,65+,F,59,Unknown,No,No,Pharmacist
+KYM-10029,2024-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,45-64,M,87,Unknown,No,No,Consumer
+KYM-10030,2024-Q4,Kymzora,0.5 mg,Fatigue,No,Recovered,Unknown,F,46,Unknown,Yes,No,Consumer
+KYM-10031,2024-Q4,Kymzora,0.5 mg,Dyspepsia,No,Recovered,18-44,M,130,Unknown,Yes,No,Consumer
+KYM-10032,2024-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovered,Unknown,M,170,Unknown,No,Yes,Consumer
+KYM-10033,2024-Q4,Kymzora,0.5 mg,Diarrhoea,No,Unknown,45-64,F,98,Unknown,No,No,Physician
+KYM-10034,2024-Q4,Kymzora,0.5 mg,Pancreatitis,Yes,Recovering,45-64,M,168,No,No,Yes,Physician
+KYM-10035,2024-Q4,Kymzora,0.5 mg,Vomiting,Yes,Recovered,45-64,F,138,No,Yes,No,Physician
+KYM-10036,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,M,6,No,No,No,Physician
+KYM-10037,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,M,108,Unknown,No,No,Physician
+KYM-10038,2024-Q4,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,F,21,No,Unknown,Yes,Consumer
+KYM-10039,2024-Q4,Kymzora,0.5 mg,Dyspepsia,No,Recovered,65+,M,143,No,No,No,Consumer
+KYM-10040,2024-Q4,Kymzora,0.5 mg,Injection site reaction,No,Recovered,65+,F,36,No,No,No,Pharmacist
+KYM-10041,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,65+,M,181,No,Yes,No,Consumer
+KYM-10042,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,,No,Unknown,Yes,Physician
+KYM-10043,2024-Q4,Kymzora,0.5 mg,Abdominal pain,No,Not recovered,45-64,M,61,No,No,No,Consumer
+KYM-10044,2024-Q4,Kymzora,0.5 mg,Abdominal pain,No,Recovered,18-44,F,183,No,No,Yes,Pharmacist
+KYM-10045,2024-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovering,65+,F,76,No,Yes,No,Physician
+KYM-10046,2024-Q4,Kymzora,0.5 mg,Dyspepsia,No,Not recovered,65+,M,178,Unknown,No,No,Consumer
+KYM-10047,2024-Q4,Kymzora,0.5 mg,Vomiting,No,Unknown,45-64,M,177,Unknown,No,Yes,Physician
+KYM-10048,2024-Q4,Kymzora,0.5 mg,Fatigue,No,Recovered,65+,M,48,Unknown,No,No,Physician
+KYM-10049,2024-Q4,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,M,191,No,No,No,Consumer
+KYM-10050,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,M,99,Unknown,Yes,No,Pharmacist
+KYM-10051,2024-Q4,Kymzora,0.5 mg,Rash,No,Recovered,18-44,F,56,No,No,No,Physician
+KYM-10052,2024-Q4,Kymzora,0.5 mg,Fatigue,No,Recovered,45-64,M,,No,No,No,Pharmacist
+KYM-10053,2024-Q4,Kymzora,0.5 mg,Fatigue,No,Unknown,65+,M,,Unknown,Yes,Yes,Pharmacist
+KYM-10054,2024-Q4,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,F,165,No,No,No,Physician
+KYM-10055,2024-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovered,Unknown,F,41,Unknown,Yes,Yes,Pharmacist
+KYM-10056,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,101,Yes,Unknown,Yes,Physician
+KYM-10057,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,M,,No,Unknown,No,Physician
+KYM-10058,2024-Q4,Kymzora,0.5 mg,Dyspepsia,No,Recovering,18-44,M,102,No,No,No,Physician
+KYM-10059,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,F,155,No,Unknown,Yes,Consumer
+KYM-10060,2024-Q4,Kymzora,0.5 mg,Injection site reaction,No,Not recovered,18-44,F,104,Unknown,No,Yes,Physician
+KYM-10061,2024-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,45-64,F,180,No,No,No,Consumer
+KYM-10062,2024-Q4,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,M,39,No,No,No,Pharmacist
+KYM-10063,2024-Q4,Kymzora,0.5 mg,Abdominal pain,No,Not recovered,45-64,F,68,Unknown,Yes,No,Physician
+KYM-10064,2024-Q4,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,F,,No,Unknown,No,Physician
+KYM-10065,2024-Q4,Kymzora,0.5 mg,Abdominal pain,No,Not recovered,65+,M,,Unknown,No,No,Consumer
+KYM-10066,2024-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,129,No,No,No,Pharmacist
+KYM-10067,2024-Q4,Kymzora,0.5 mg,Nausea,No,Unknown,65+,F,,Unknown,No,No,Consumer
+KYM-10068,2025-Q1,Kymzora,0.5 mg,Hypoglycaemia,Yes,Recovered,18-44,M,,No,Yes,No,Physician
+KYM-10069,2025-Q1,Kymzora,0.5 mg,Dyspepsia,No,Recovering,65+,F,81,No,No,Yes,Physician
+KYM-10070,2025-Q1,Kymzora,0.5 mg,Rash,No,Recovered,45-64,M,,Unknown,No,Yes,Physician
+KYM-10071,2025-Q1,Kymzora,0.5 mg,Dyspepsia,No,Unknown,45-64,F,,No,No,Yes,Physician
+KYM-10072,2025-Q1,Kymzora,0.5 mg,Injection site reaction,No,Not recovered,18-44,M,13,No,Yes,Yes,Physician
+KYM-10073,2025-Q1,Kymzora,0.5 mg,Constipation,No,Recovering,65+,F,111,No,No,No,Physician
+KYM-10074,2025-Q1,Kymzora,0.5 mg,Pancreatitis,No,Recovered,45-64,M,91,Yes,No,No,Consumer
+KYM-10075,2025-Q1,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,65+,M,91,Unknown,Unknown,Yes,Physician
+KYM-10076,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,,Unknown,No,No,Consumer
+KYM-10077,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,9,No,No,Yes,Literature
+KYM-10078,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovering,65+,M,164,Unknown,No,Yes,Consumer
+KYM-10079,2025-Q1,Kymzora,0.5 mg,Vomiting,No,Recovering,18-44,M,116,Unknown,Unknown,No,Consumer
+KYM-10080,2025-Q1,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,22,No,No,No,Physician
+KYM-10081,2025-Q1,Kymzora,0.5 mg,Abdominal pain,No,Unknown,45-64,M,196,Unknown,No,Yes,Physician
+KYM-10082,2025-Q1,Kymzora,0.5 mg,Dyspepsia,No,Recovered,18-44,M,,Unknown,No,Yes,Physician
+KYM-10083,2025-Q1,Kymzora,0.5 mg,Injection site reaction,No,Unknown,Unknown,M,,No,No,No,Physician
+KYM-10084,2025-Q1,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,,Unknown,No,No,Physician
+KYM-10085,2025-Q1,Kymzora,0.5 mg,Abdominal pain,No,Recovered,65+,M,128,No,No,No,Physician
+KYM-10086,2025-Q1,Kymzora,0.5 mg,Nausea,No,Recovering,65+,F,63,No,No,No,Pharmacist
+KYM-10087,2025-Q1,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,F,157,No,No,Yes,Physician
+KYM-10088,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,18-44,F,177,No,No,No,Pharmacist
+KYM-10089,2025-Q1,Kymzora,0.5 mg,Fatigue,No,Recovering,18-44,F,174,Unknown,No,No,Physician
+KYM-10090,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,F,56,Unknown,Unknown,Yes,Consumer
+KYM-10091,2025-Q1,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,F,82,No,No,No,Consumer
+KYM-10092,2025-Q1,Kymzora,0.5 mg,Hypoglycaemia,Yes,Recovered,45-64,F,100,No,No,No,Pharmacist
+KYM-10093,2025-Q1,Kymzora,0.5 mg,Headache,No,Recovering,65+,F,104,Unknown,No,No,Physician
+KYM-10094,2025-Q1,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,F,163,No,Yes,Yes,Consumer
+KYM-10095,2025-Q1,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,48,No,No,No,Physician
+KYM-10096,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,Unknown,F,,Unknown,No,Yes,Consumer
+KYM-10097,2025-Q1,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,M,190,Unknown,No,No,Consumer
+KYM-10098,2025-Q1,Kymzora,0.5 mg,Dyspepsia,No,Recovered,65+,M,49,No,No,Yes,Physician
+KYM-10099,2025-Q1,Kymzora,0.5 mg,Dyspepsia,No,Recovering,45-64,F,119,No,Yes,Yes,Physician
+KYM-10100,2025-Q1,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,F,,No,Yes,No,Consumer
+KYM-10101,2025-Q1,Kymzora,0.5 mg,Headache,No,Recovered,65+,M,124,No,Unknown,No,Physician
+KYM-10102,2025-Q1,Kymzora,0.5 mg,Fatigue,No,Recovered,45-64,M,144,Unknown,No,Yes,Physician
+KYM-10103,2025-Q1,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,155,No,No,No,Physician
+KYM-10104,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,F,,No,Unknown,No,Physician
+KYM-10105,2025-Q1,Kymzora,0.5 mg,Fatigue,No,Recovering,18-44,M,192,Unknown,No,No,Physician
+KYM-10106,2025-Q1,Kymzora,0.5 mg,Headache,No,Unknown,65+,M,184,Unknown,No,Yes,Pharmacist
+KYM-10107,2025-Q1,Kymzora,0.5 mg,Injection site reaction,No,Unknown,45-64,M,152,Unknown,Yes,No,Consumer
+KYM-10108,2025-Q1,Kymzora,0.5 mg,Headache,No,Recovering,45-64,M,,Unknown,No,No,Literature
+KYM-10109,2025-Q1,Kymzora,0.5 mg,Abdominal pain,No,Recovering,18-44,F,82,No,No,Yes,Physician
+KYM-10110,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,18-44,F,184,Unknown,No,No,Consumer
+KYM-10111,2025-Q1,Kymzora,0.5 mg,Constipation,No,Not recovered,65+,M,149,Yes,No,Yes,Physician
+KYM-10112,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,Unknown,M,,No,No,No,Physician
+KYM-10113,2025-Q1,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,148,Unknown,No,No,Pharmacist
+KYM-10114,2025-Q1,Kymzora,0.5 mg,Abdominal pain,No,Recovered,45-64,M,172,Unknown,Unknown,No,Physician
+KYM-10115,2025-Q1,Kymzora,0.5 mg,Headache,No,Recovered,65+,M,47,No,Yes,Yes,Consumer
+KYM-10116,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,18-44,F,192,No,No,No,Literature
+KYM-10117,2025-Q1,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,144,No,Yes,No,Consumer
+KYM-10118,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,Unknown,F,89,No,Yes,No,Consumer
+KYM-10119,2025-Q1,Kymzora,0.5 mg,Rash,No,Unknown,65+,M,129,No,No,Yes,Pharmacist
+KYM-10120,2025-Q1,Kymzora,0.5 mg,Decreased appetite,Yes,Recovered,45-64,M,175,No,Unknown,No,Consumer
+KYM-10121,2025-Q1,Kymzora,0.5 mg,Nausea,No,Recovering,18-44,F,93,No,No,No,Consumer
+KYM-10122,2025-Q1,Kymzora,0.5 mg,Fatigue,No,Not recovered,45-64,M,52,Unknown,No,Yes,Physician
+KYM-10123,2025-Q1,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,F,42,Unknown,Yes,Yes,Consumer
+KYM-10124,2025-Q1,Kymzora,0.5 mg,Constipation,No,Recovering,45-64,M,66,No,No,Yes,Physician
+KYM-10125,2025-Q1,Kymzora,0.5 mg,Constipation,No,Recovered,65+,M,,No,Yes,No,Pharmacist
+KYM-10126,2025-Q1,Kymzora,0.5 mg,Headache,No,Unknown,65+,M,184,Yes,Unknown,No,Consumer
+KYM-10127,2025-Q1,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,Unknown,M,184,Unknown,No,No,Physician
+KYM-10128,2025-Q1,Kymzora,0.5 mg,Rash,No,Recovered,45-64,F,60,Unknown,Unknown,No,Pharmacist
+KYM-10129,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,F,62,Unknown,No,No,Physician
+KYM-10130,2025-Q1,Kymzora,0.5 mg,Hypoglycaemia,Yes,Recovering,65+,M,140,No,No,Yes,Physician
+KYM-10131,2025-Q1,Kymzora,0.5 mg,Headache,No,Recovering,45-64,M,91,Unknown,No,No,Literature
+KYM-10132,2025-Q1,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,M,78,Yes,Unknown,No,Consumer
+KYM-10133,2025-Q1,Kymzora,0.5 mg,Nausea,No,Recovering,18-44,F,166,Yes,No,No,Physician
+KYM-10134,2025-Q1,Kymzora,0.5 mg,Vomiting,No,Recovered,18-44,F,191,No,Unknown,No,Consumer
+KYM-10135,2025-Q1,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,F,167,No,No,No,Literature
+KYM-10136,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,160,No,Yes,No,Consumer
+KYM-10137,2025-Q1,Kymzora,0.5 mg,Vomiting,No,Unknown,45-64,M,76,No,No,Yes,Literature
+KYM-10138,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,18-44,M,23,Unknown,No,No,Physician
+KYM-10139,2025-Q1,Kymzora,0.5 mg,Hypoglycaemia,No,Not recovered,18-44,F,105,Unknown,No,No,Physician
+KYM-10140,2025-Q1,Kymzora,0.5 mg,Vomiting,No,Unknown,65+,M,111,No,Yes,No,Consumer
+KYM-10141,2025-Q1,Kymzora,0.5 mg,Vomiting,No,Unknown,45-64,F,148,No,Unknown,No,Physician
+KYM-10142,2025-Q1,Kymzora,0.5 mg,Fatigue,No,Recovered,45-64,F,,No,No,Yes,Physician
+KYM-10143,2025-Q1,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,124,No,No,No,Literature
+KYM-10144,2025-Q1,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,M,,Unknown,No,Yes,Consumer
+KYM-10145,2025-Q1,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,104,No,No,No,Physician
+KYM-10146,2025-Q1,Kymzora,0.5 mg,Decreased appetite,No,Recovered,65+,M,175,Unknown,Yes,No,Physician
+KYM-10147,2025-Q1,Kymzora,0.5 mg,Diarrhoea,No,Not recovered,65+,F,,Unknown,Yes,Yes,Pharmacist
+KYM-10148,2025-Q1,Kymzora,0.5 mg,Constipation,No,Recovered,65+,F,103,Unknown,No,No,Pharmacist
+KYM-10149,2025-Q1,Kymzora,0.5 mg,Vomiting,No,Recovering,65+,M,37,No,No,No,Physician
+KYM-10150,2025-Q1,Kymzora,0.5 mg,Nausea,No,Not recovered,45-64,F,81,Unknown,No,No,Physician
+KYM-10151,2025-Q1,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,45-64,F,,Unknown,Yes,No,Physician
+KYM-10152,2025-Q1,Kymzora,0.5 mg,Headache,No,Recovered,18-44,M,61,No,Unknown,No,Consumer
+KYM-10153,2025-Q1,Kymzora,0.5 mg,Decreased appetite,No,Recovering,Unknown,M,131,Unknown,Yes,No,Consumer
+KYM-10154,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,101,No,Unknown,No,Consumer
+KYM-10155,2025-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovered,18-44,F,74,No,No,Yes,Pharmacist
+KYM-10156,2025-Q2,Kymzora,0.5 mg,Constipation,No,Recovering,45-64,F,170,No,Unknown,Yes,Physician
+KYM-10157,2025-Q2,Kymzora,0.5 mg,Abdominal pain,No,Recovered,18-44,M,174,Yes,Yes,No,Physician
+KYM-10158,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Unknown,45-64,F,95,Unknown,No,Yes,Consumer
+KYM-10159,2025-Q2,Kymzora,0.5 mg,Decreased appetite,No,Recovered,Unknown,M,168,Unknown,No,No,Physician
+KYM-10160,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,98,Unknown,No,No,Consumer
+KYM-10161,2025-Q2,Kymzora,0.5 mg,Abdominal pain,Yes,Recovered,18-44,F,163,No,No,No,Physician
+KYM-10162,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,F,108,No,Unknown,No,Consumer
+KYM-10163,2025-Q2,Kymzora,0.5 mg,Rash,No,Recovered,18-44,F,97,No,No,No,Physician
+KYM-10164,2025-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovered,18-44,M,142,Unknown,No,Yes,Physician
+KYM-10165,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,M,,No,No,No,Physician
+KYM-10166,2025-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovering,45-64,M,88,No,No,Yes,Pharmacist
+KYM-10167,2025-Q2,Kymzora,0.5 mg,Injection site reaction,No,Unknown,45-64,M,14,Yes,Yes,No,Consumer
+KYM-10168,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovering,18-44,M,48,No,No,No,Physician
+KYM-10169,2025-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,F,180,Unknown,No,Yes,Physician
+KYM-10170,2025-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovering,65+,M,103,Unknown,Unknown,Yes,Consumer
+KYM-10171,2025-Q2,Kymzora,0.5 mg,Fatigue,No,Not recovered,65+,F,165,Unknown,Yes,Yes,Consumer
+KYM-10172,2025-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovering,45-64,M,114,Unknown,No,Yes,Consumer
+KYM-10173,2025-Q2,Kymzora,0.5 mg,Constipation,Yes,Recovering,45-64,M,47,No,No,No,Physician
+KYM-10174,2025-Q2,Kymzora,0.5 mg,Diarrhoea,No,Not recovered,Unknown,M,3,No,No,No,Physician
+KYM-10175,2025-Q2,Kymzora,0.5 mg,Headache,No,Unknown,65+,F,,No,Unknown,Yes,Consumer
+KYM-10176,2025-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,49,No,No,No,Consumer
+KYM-10177,2025-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,F,112,Unknown,No,No,Consumer
+KYM-10178,2025-Q2,Kymzora,0.5 mg,Abdominal pain,No,Recovering,18-44,M,51,Unknown,Yes,No,Pharmacist
+KYM-10179,2025-Q2,Kymzora,0.5 mg,Nausea,No,Not recovered,45-64,F,79,No,Yes,No,Consumer
+KYM-10180,2025-Q2,Kymzora,0.5 mg,Decreased appetite,No,Unknown,45-64,F,174,Unknown,Unknown,Yes,Literature
+KYM-10181,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Unknown,65+,F,,No,No,No,Physician
+KYM-10182,2025-Q2,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,F,11,No,No,No,Consumer
+KYM-10183,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,65+,M,117,Unknown,No,No,Physician
+KYM-10184,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,144,Yes,No,No,Physician
+KYM-10185,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,65+,M,167,No,No,No,Physician
+KYM-10186,2025-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,28,Yes,No,No,Pharmacist
+KYM-10187,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,65+,F,76,Unknown,Yes,No,Consumer
+KYM-10188,2025-Q2,Kymzora,0.5 mg,Nausea,No,Not recovered,65+,F,130,No,No,No,Physician
+KYM-10189,2025-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovered,65+,F,73,Unknown,Unknown,No,Physician
+KYM-10190,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,M,19,Unknown,No,No,Physician
+KYM-10191,2025-Q2,Kymzora,0.5 mg,Diarrhoea,No,Unknown,45-64,F,32,No,Yes,No,Physician
+KYM-10192,2025-Q2,Kymzora,0.5 mg,Decreased appetite,No,Unknown,65+,F,10,No,No,No,Consumer
+KYM-10193,2025-Q2,Kymzora,0.5 mg,Nausea,No,Unknown,Unknown,F,128,No,No,No,Consumer
+KYM-10194,2025-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,M,151,Unknown,Yes,Yes,Physician
+KYM-10195,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovering,18-44,F,,No,Yes,No,Physician
+KYM-10196,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,,Unknown,Unknown,No,Pharmacist
+KYM-10197,2025-Q2,Kymzora,0.5 mg,Injection site reaction,No,Not recovered,65+,M,78,Unknown,No,No,Physician
+KYM-10198,2025-Q2,Kymzora,0.5 mg,Injection site reaction,No,Unknown,65+,M,22,Unknown,Unknown,No,Physician
+KYM-10199,2025-Q2,Kymzora,0.5 mg,Rash,No,Recovered,18-44,F,108,No,No,No,Physician
+KYM-10200,2025-Q2,Kymzora,0.5 mg,Fatigue,No,Recovering,45-64,M,89,Unknown,No,Yes,Consumer
+KYM-10201,2025-Q2,Kymzora,0.5 mg,Abdominal pain,No,Recovered,45-64,M,176,Unknown,Unknown,No,Physician
+KYM-10202,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,,No,No,No,Physician
+KYM-10203,2025-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovering,45-64,F,170,No,No,Yes,Consumer
+KYM-10204,2025-Q2,Kymzora,0.5 mg,Hypoglycaemia,Yes,Recovered,45-64,F,87,No,No,Yes,Physician
+KYM-10205,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,65+,F,,No,Yes,No,Pharmacist
+KYM-10206,2025-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovered,18-44,M,53,Yes,No,No,Physician
+KYM-10207,2025-Q2,Kymzora,0.5 mg,Rash,No,Recovered,65+,M,83,No,Yes,Yes,Consumer
+KYM-10208,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,160,Unknown,Yes,Yes,Consumer
+KYM-10209,2025-Q2,Kymzora,0.5 mg,Abdominal pain,No,Recovering,45-64,M,,Unknown,No,No,Physician
+KYM-10210,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,18-44,F,,No,Yes,Yes,Physician
+KYM-10211,2025-Q2,Kymzora,0.5 mg,Fatigue,No,Recovered,65+,M,89,No,Yes,No,Pharmacist
+KYM-10212,2025-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovering,65+,F,119,No,No,Yes,Physician
+KYM-10213,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,,No,Yes,No,Physician
+KYM-10214,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,F,,Unknown,Unknown,No,Consumer
+KYM-10215,2025-Q2,Kymzora,0.5 mg,Headache,No,Unknown,45-64,M,126,No,No,No,Consumer
+KYM-10216,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,,Unknown,Unknown,Yes,Literature
+KYM-10217,2025-Q2,Kymzora,0.5 mg,Decreased appetite,No,Not recovered,65+,M,89,Unknown,No,No,Physician
+KYM-10218,2025-Q2,Kymzora,0.5 mg,Constipation,No,Recovered,18-44,M,,Unknown,Unknown,No,Physician
+KYM-10219,2025-Q2,Kymzora,0.5 mg,Decreased appetite,No,Recovering,45-64,M,,No,No,Yes,Physician
+KYM-10220,2025-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Not recovered,18-44,F,176,Unknown,Unknown,No,Physician
+KYM-10221,2025-Q2,Kymzora,0.5 mg,Decreased appetite,No,Recovered,65+,M,174,Unknown,Yes,No,Physician
+KYM-10222,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,65+,F,,Unknown,No,No,Consumer
+KYM-10223,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Unknown,65+,F,,No,No,No,Physician
+KYM-10224,2025-Q2,Kymzora,0.5 mg,Constipation,No,Recovering,65+,F,16,Unknown,No,Yes,Consumer
+KYM-10225,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,65+,F,99,No,Unknown,No,Physician
+KYM-10226,2025-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,F,123,Unknown,No,Yes,Physician
+KYM-10227,2025-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,18-44,M,,Unknown,Yes,No,Physician
+KYM-10228,2025-Q2,Kymzora,0.5 mg,Headache,Yes,Recovering,18-44,F,17,No,No,No,Consumer
+KYM-10229,2025-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,,Unknown,No,Yes,Consumer
+KYM-10230,2025-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,65+,F,88,No,Unknown,No,Physician
+KYM-10231,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,26,Unknown,No,No,Consumer
+KYM-10232,2025-Q2,Kymzora,0.5 mg,Headache,No,Recovering,65+,M,,Unknown,Yes,No,Consumer
+KYM-10233,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,18-44,M,160,No,No,Yes,Consumer
+KYM-10234,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,18-44,M,146,No,Unknown,Yes,Physician
+KYM-10235,2025-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovering,18-44,M,12,Yes,Unknown,No,Physician
+KYM-10236,2025-Q2,Kymzora,0.5 mg,Injection site reaction,No,Unknown,65+,F,58,Unknown,No,No,Literature
+KYM-10237,2025-Q2,Kymzora,0.5 mg,Headache,No,Recovered,18-44,M,30,No,Yes,No,Physician
+KYM-10238,2025-Q2,Kymzora,0.5 mg,Constipation,Yes,Not recovered,65+,M,104,Unknown,No,No,Physician
+KYM-10239,2025-Q2,Kymzora,0.5 mg,Injection site reaction,No,Unknown,18-44,M,135,Unknown,Yes,No,Physician
+KYM-10240,2025-Q2,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,M,191,Yes,Unknown,No,Physician
+KYM-10241,2025-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovering,65+,M,195,Unknown,No,Yes,Pharmacist
+KYM-10242,2025-Q2,Kymzora,0.5 mg,Nausea,Yes,Recovered,Unknown,M,,No,Yes,Yes,Literature
+KYM-10243,2025-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,45-64,M,59,No,Yes,Yes,Consumer
+KYM-10244,2025-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Unknown,65+,F,77,No,Unknown,No,Physician
+KYM-10245,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,M,194,No,Yes,No,Pharmacist
+KYM-10246,2025-Q2,Kymzora,0.5 mg,Decreased appetite,Yes,Not recovered,45-64,M,129,Unknown,Yes,No,Consumer
+KYM-10247,2025-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovered,18-44,F,37,No,No,No,Consumer
+KYM-10248,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Not recovered,45-64,F,10,Unknown,Yes,Yes,Consumer
+KYM-10249,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,93,No,Yes,Yes,Physician
+KYM-10250,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,90,No,No,No,Physician
+KYM-10251,2025-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,45-64,F,16,Unknown,No,No,Literature
+KYM-10252,2025-Q2,Kymzora,0.5 mg,Diarrhoea,No,Not recovered,45-64,M,86,No,No,Yes,Consumer
+KYM-10253,2025-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,F,,Unknown,No,Yes,Consumer
+KYM-10254,2025-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,121,Unknown,No,No,Physician
+KYM-10255,2025-Q2,Kymzora,0.5 mg,Constipation,No,Recovered,65+,M,28,No,No,No,Physician
+KYM-10256,2025-Q2,Kymzora,0.5 mg,Vomiting,Yes,Recovering,45-64,F,113,Unknown,No,No,Physician
+KYM-10257,2025-Q2,Kymzora,0.5 mg,Fatigue,No,Unknown,Unknown,F,141,No,Unknown,No,Consumer
+KYM-10258,2025-Q2,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,M,,Unknown,No,No,Consumer
+KYM-10259,2025-Q2,Kymzora,0.5 mg,Dyspepsia,No,Unknown,65+,M,85,No,Yes,Yes,Physician
+KYM-10260,2025-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,180,Unknown,Yes,No,Consumer
+KYM-10261,2025-Q2,Kymzora,0.5 mg,Vomiting,Yes,Unknown,45-64,M,153,No,Unknown,Yes,Physician
+KYM-10262,2025-Q2,Kymzora,0.5 mg,Headache,No,Recovered,18-44,F,63,No,No,No,Pharmacist
+KYM-10263,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,18-44,F,,No,No,Yes,Physician
+KYM-10264,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Unknown,45-64,M,99,Unknown,No,No,Consumer
+KYM-10265,2025-Q3,Kymzora,0.5 mg,Abdominal pain,No,Recovered,65+,F,37,Unknown,Unknown,No,Consumer
+KYM-10266,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,152,No,No,No,Physician
+KYM-10267,2025-Q3,Kymzora,0.5 mg,Fatigue,No,Unknown,65+,M,141,Unknown,No,Yes,Physician
+KYM-10268,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,61,Unknown,No,No,Physician
+KYM-10269,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovering,Unknown,M,158,No,No,No,Consumer
+KYM-10270,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovered,65+,M,52,Unknown,No,No,Physician
+KYM-10271,2025-Q3,Kymzora,0.5 mg,Rash,No,Recovered,45-64,F,66,No,Unknown,No,Consumer
+KYM-10272,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,F,158,No,No,No,Consumer
+KYM-10273,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovered,Unknown,M,,Unknown,No,Yes,Consumer
+KYM-10274,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,F,178,No,No,No,Consumer
+KYM-10275,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovering,Unknown,M,56,Unknown,No,No,Physician
+KYM-10276,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,F,151,No,No,No,Physician
+KYM-10277,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,F,67,Unknown,Unknown,No,Physician
+KYM-10278,2025-Q3,Kymzora,0.5 mg,Constipation,No,Unknown,45-64,M,144,No,Yes,No,Physician
+KYM-10279,2025-Q3,Kymzora,0.5 mg,Headache,No,Recovered,45-64,M,,Unknown,Yes,No,Physician
+KYM-10280,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovering,65+,F,54,Unknown,Yes,No,Physician
+KYM-10281,2025-Q3,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,M,44,Unknown,No,No,Physician
+KYM-10282,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovering,18-44,F,194,No,No,No,Consumer
+KYM-10283,2025-Q3,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,18-44,M,69,No,No,No,Consumer
+KYM-10284,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,,Unknown,Unknown,No,Physician
+KYM-10285,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,M,46,No,Yes,No,Consumer
+KYM-10286,2025-Q3,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,M,112,No,No,Yes,Consumer
+KYM-10287,2025-Q3,Kymzora,0.5 mg,Constipation,No,Recovering,45-64,F,55,Unknown,No,No,Consumer
+KYM-10288,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,M,,No,No,No,Consumer
+KYM-10289,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Unknown,45-64,F,,Unknown,Unknown,No,Consumer
+KYM-10290,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Unknown,18-44,F,,Unknown,No,No,Consumer
+KYM-10291,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,M,105,Unknown,No,No,Physician
+KYM-10292,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,F,102,Unknown,Unknown,No,Physician
+KYM-10293,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Not recovered,45-64,F,143,No,Yes,No,Physician
+KYM-10294,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,F,120,Unknown,No,Yes,Physician
+KYM-10295,2025-Q3,Kymzora,0.5 mg,Injection site reaction,Yes,Recovered,18-44,M,42,No,Yes,Yes,Pharmacist
+KYM-10296,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,46,No,Yes,No,Pharmacist
+KYM-10297,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovering,18-44,M,87,Unknown,No,No,Physician
+KYM-10298,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,Unknown,M,,No,No,No,Consumer
+KYM-10299,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Unknown,45-64,F,,Unknown,No,Yes,Physician
+KYM-10300,2025-Q3,Kymzora,0.5 mg,Nausea,No,Unknown,18-44,F,200,No,No,No,Physician
+KYM-10301,2025-Q3,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,M,,Unknown,Unknown,No,Pharmacist
+KYM-10302,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,F,159,No,No,No,Physician
+KYM-10303,2025-Q3,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,M,,Unknown,Unknown,No,Consumer
+KYM-10304,2025-Q3,Kymzora,0.5 mg,Fatigue,No,Recovered,45-64,F,68,Unknown,No,No,Physician
+KYM-10305,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovered,18-44,M,57,No,No,Yes,Consumer
+KYM-10306,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,95,No,No,Yes,Consumer
+KYM-10307,2025-Q3,Kymzora,0.5 mg,Injection site reaction,Yes,Recovering,45-64,M,160,No,No,No,Physician
+KYM-10308,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,65+,F,,Unknown,Yes,No,Consumer
+KYM-10309,2025-Q3,Kymzora,0.5 mg,Fatigue,No,Recovered,45-64,M,168,No,Yes,No,Pharmacist
+KYM-10310,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,Unknown,F,,Yes,Yes,No,Physician
+KYM-10311,2025-Q3,Kymzora,0.5 mg,Decreased appetite,No,Recovering,45-64,F,53,Unknown,Yes,No,Physician
+KYM-10312,2025-Q3,Kymzora,0.5 mg,Headache,No,Recovered,45-64,M,104,Yes,No,No,Consumer
+KYM-10313,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,F,117,Unknown,No,Yes,Physician
+KYM-10314,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,M,188,Unknown,No,No,Physician
+KYM-10315,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Unknown,18-44,M,18,Unknown,Yes,Yes,Consumer
+KYM-10316,2025-Q3,Kymzora,0.5 mg,Pancreatitis,Yes,Recovered,Unknown,M,192,No,No,No,Consumer
+KYM-10317,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovered,65+,F,114,Unknown,Yes,Yes,Consumer
+KYM-10318,2025-Q3,Kymzora,0.5 mg,Nausea,Yes,Not recovered,65+,F,,Unknown,No,No,Consumer
+KYM-10319,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,116,Unknown,No,No,Physician
+KYM-10320,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,73,No,Unknown,No,Physician
+KYM-10321,2025-Q3,Kymzora,0.5 mg,Rash,No,Recovering,45-64,F,143,Unknown,Yes,Yes,Physician
+KYM-10322,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Unknown,45-64,F,129,Unknown,Yes,No,Physician
+KYM-10323,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,,Unknown,Yes,No,Pharmacist
+KYM-10324,2025-Q3,Kymzora,0.5 mg,Diarrhoea,Yes,Recovered,45-64,F,,No,No,No,Physician
+KYM-10325,2025-Q3,Kymzora,0.5 mg,Headache,No,Recovered,65+,M,100,Unknown,No,No,Physician
+KYM-10326,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Unknown,18-44,M,,No,Yes,Yes,Consumer
+KYM-10327,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,M,,No,Unknown,No,Pharmacist
+KYM-10328,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,F,181,No,Yes,No,Physician
+KYM-10329,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Not recovered,45-64,M,142,Unknown,Unknown,No,Literature
+KYM-10330,2025-Q3,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,F,134,No,No,Yes,Consumer
+KYM-10331,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,F,96,Unknown,No,No,Physician
+KYM-10332,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovering,18-44,M,45,No,No,No,Consumer
+KYM-10333,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,15,No,No,No,Physician
+KYM-10334,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Unknown,18-44,M,192,No,No,No,Consumer
+KYM-10335,2025-Q3,Kymzora,0.5 mg,Constipation,No,Recovering,45-64,M,,No,No,No,Consumer
+KYM-10336,2025-Q3,Kymzora,0.5 mg,Abdominal pain,No,Not recovered,45-64,M,73,Unknown,No,No,Pharmacist
+KYM-10337,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Unknown,45-64,M,,No,No,No,Physician
+KYM-10338,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovering,65+,F,121,Unknown,No,Yes,Literature
+KYM-10339,2025-Q3,Kymzora,0.5 mg,Nausea,No,Not recovered,65+,F,101,Unknown,Yes,No,Consumer
+KYM-10340,2025-Q3,Kymzora,0.5 mg,Hypoglycaemia,No,Unknown,65+,F,,No,No,Yes,Consumer
+KYM-10341,2025-Q3,Kymzora,0.5 mg,Nausea,No,Not recovered,65+,F,51,Unknown,Unknown,Yes,Physician
+KYM-10342,2025-Q3,Kymzora,0.5 mg,Constipation,No,Unknown,65+,F,16,No,Yes,No,Literature
+KYM-10343,2025-Q3,Kymzora,0.5 mg,Headache,No,Recovered,45-64,M,44,No,No,No,Consumer
+KYM-10344,2025-Q3,Kymzora,0.5 mg,Fatigue,No,Recovering,65+,F,186,Unknown,Unknown,No,Physician
+KYM-10345,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Unknown,65+,M,23,Unknown,Unknown,No,Physician
+KYM-10346,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovering,45-64,F,151,Unknown,No,No,Physician
+KYM-10347,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,F,198,Unknown,No,No,Consumer
+KYM-10348,2025-Q3,Kymzora,0.5 mg,Constipation,No,Recovering,45-64,F,98,Unknown,Yes,Yes,Consumer
+KYM-10349,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Unknown,18-44,F,44,Unknown,No,Yes,Physician
+KYM-10350,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,M,,No,No,No,Physician
+KYM-10351,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,65+,F,38,Unknown,Yes,No,Consumer
+KYM-10352,2025-Q3,Kymzora,0.5 mg,Abdominal pain,Yes,Recovering,18-44,F,,Unknown,Unknown,No,Literature
+KYM-10353,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,M,11,No,No,Yes,Physician
+KYM-10354,2025-Q3,Kymzora,0.5 mg,Headache,Yes,Recovered,45-64,F,45,No,Yes,Yes,Physician
+KYM-10355,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovering,45-64,M,6,Yes,Unknown,No,Physician
+KYM-10356,2025-Q3,Kymzora,0.5 mg,Decreased appetite,No,Unknown,65+,M,193,No,Unknown,No,Consumer
+KYM-10357,2025-Q3,Kymzora,0.5 mg,Rash,No,Recovered,45-64,F,105,No,Yes,Yes,Physician
+KYM-10358,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,137,Yes,No,Yes,Pharmacist
+KYM-10359,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovered,18-44,F,68,No,No,No,Physician
+KYM-10360,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,65+,M,,Unknown,Unknown,No,Consumer
+KYM-10361,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,M,117,No,Unknown,No,Consumer
+KYM-10362,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,F,12,Unknown,No,Yes,Consumer
+KYM-10363,2025-Q3,Kymzora,0.5 mg,Abdominal pain,No,Recovering,45-64,M,166,Unknown,No,No,Physician
+KYM-10364,2025-Q3,Kymzora,0.5 mg,Hypoglycaemia,No,Not recovered,45-64,M,165,Unknown,No,No,Consumer
+KYM-10365,2025-Q3,Kymzora,0.5 mg,Decreased appetite,No,Recovering,45-64,M,57,No,Yes,No,Consumer
+KYM-10366,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovered,65+,M,179,No,Unknown,No,Consumer
+KYM-10367,2025-Q3,Kymzora,0.5 mg,Vomiting,No,Unknown,45-64,F,,No,Yes,No,Physician
+KYM-10368,2025-Q3,Kymzora,0.5 mg,Abdominal pain,No,Not recovered,45-64,F,79,No,No,No,Physician
+KYM-10369,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,105,No,No,No,Consumer
+KYM-10370,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,65+,M,114,Unknown,No,No,Physician
+KYM-10371,2025-Q3,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,M,35,No,No,No,Pharmacist
+KYM-10372,2025-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovered,18-44,F,177,No,No,Yes,Consumer
+KYM-10373,2025-Q3,Kymzora,0.5 mg,Abdominal pain,No,Unknown,45-64,M,57,No,Yes,Yes,Pharmacist
+KYM-10374,2025-Q3,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,45-64,F,69,Unknown,No,No,Physician
+KYM-10375,2025-Q3,Kymzora,0.5 mg,Rash,No,Recovered,Unknown,M,130,No,Yes,No,Physician
+KYM-10376,2025-Q3,Kymzora,0.5 mg,Headache,No,Unknown,45-64,F,,Unknown,No,No,Consumer
+KYM-10377,2025-Q3,Kymzora,0.5 mg,Decreased appetite,No,Recovered,65+,F,12,No,Yes,No,Pharmacist
+KYM-10378,2025-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,92,Unknown,Unknown,No,Physician
+KYM-10379,2025-Q3,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,M,170,No,Yes,No,Consumer
+KYM-10380,2025-Q3,Kymzora,0.5 mg,Nausea,No,Not recovered,45-64,F,,No,Yes,Yes,Consumer
+KYM-10381,2025-Q3,Kymzora,0.5 mg,Abdominal pain,No,Not recovered,45-64,M,153,Unknown,Unknown,Yes,Physician
+KYM-10382,2025-Q3,Kymzora,0.5 mg,Decreased appetite,No,Recovered,Unknown,M,88,Unknown,Unknown,No,Consumer
+KYM-10383,2025-Q3,Kymzora,0.5 mg,Constipation,No,Recovered,65+,M,179,Unknown,Yes,Yes,Physician
+KYM-10384,2025-Q3,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,F,58,Unknown,No,No,Consumer
+KYM-10385,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovered,18-44,F,26,Unknown,Yes,No,Consumer
+KYM-10386,2025-Q3,Kymzora,0.5 mg,Injection site reaction,Yes,Recovered,45-64,F,79,No,Unknown,Yes,Physician
+KYM-10387,2025-Q3,Kymzora,0.5 mg,Headache,No,Recovering,65+,F,66,No,Yes,Yes,Physician
+KYM-10388,2025-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,M,196,No,Yes,No,Physician
+KYM-10389,2025-Q3,Kymzora,0.5 mg,Rash,No,Recovered,45-64,F,43,Unknown,No,No,Physician
+KYM-10390,2025-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,,Unknown,Yes,No,Consumer
+KYM-10391,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,F,190,No,No,No,Consumer
+KYM-10392,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,F,,No,Yes,No,Consumer
+KYM-10393,2025-Q4,Kymzora,0.5 mg,Vomiting,No,Not recovered,65+,M,84,Yes,No,No,Pharmacist
+KYM-10394,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,Unknown,F,36,No,Unknown,No,Consumer
+KYM-10395,2025-Q4,Kymzora,0.5 mg,Diarrhoea,Yes,Recovering,18-44,M,,No,No,No,Physician
+KYM-10396,2025-Q4,Kymzora,0.5 mg,Headache,No,Unknown,65+,F,174,No,Yes,No,Physician
+KYM-10397,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,65+,F,106,Unknown,No,Yes,Pharmacist
+KYM-10398,2025-Q4,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,29,No,Yes,No,Physician
+KYM-10399,2025-Q4,Kymzora,0.5 mg,Dyspepsia,No,Recovered,Unknown,M,125,No,No,No,Physician
+KYM-10400,2025-Q4,Kymzora,0.5 mg,Injection site reaction,No,Recovered,65+,M,19,No,No,Yes,Consumer
+KYM-10401,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,F,13,Unknown,Yes,No,Physician
+KYM-10402,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovering,65+,F,,Yes,No,Yes,Consumer
+KYM-10403,2025-Q4,Kymzora,0.5 mg,Fatigue,No,Recovered,18-44,M,141,Yes,No,No,Physician
+KYM-10404,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,M,142,No,No,No,Physician
+KYM-10405,2025-Q4,Kymzora,0.5 mg,Injection site reaction,No,Unknown,45-64,M,37,No,Yes,No,Physician
+KYM-10406,2025-Q4,Kymzora,0.5 mg,Nausea,No,Not recovered,45-64,M,,Yes,No,Yes,Consumer
+KYM-10407,2025-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Unknown,Unknown,M,24,No,Yes,No,Consumer
+KYM-10408,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,65+,F,,Unknown,No,No,Pharmacist
+KYM-10409,2025-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,18-44,M,52,No,Unknown,Yes,Consumer
+KYM-10410,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,F,41,Unknown,No,Yes,Physician
+KYM-10411,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovering,45-64,F,25,No,Yes,No,Physician
+KYM-10412,2025-Q4,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,F,121,Unknown,Unknown,No,Physician
+KYM-10413,2025-Q4,Kymzora,0.5 mg,Injection site reaction,Yes,Not recovered,65+,M,200,No,No,Yes,Physician
+KYM-10414,2025-Q4,Kymzora,0.5 mg,Dyspepsia,No,Recovered,18-44,F,75,Unknown,No,Yes,Physician
+KYM-10415,2025-Q4,Kymzora,0.5 mg,Diarrhoea,Yes,Recovered,18-44,M,,No,Yes,No,Pharmacist
+KYM-10416,2025-Q4,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,M,152,Unknown,No,Yes,Consumer
+KYM-10417,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,122,Unknown,No,No,Consumer
+KYM-10418,2025-Q4,Kymzora,0.5 mg,Abdominal pain,No,Not recovered,45-64,M,184,No,Unknown,No,Consumer
+KYM-10419,2025-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,45-64,F,131,Unknown,No,No,Consumer
+KYM-10420,2025-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,45-64,M,,No,No,No,Consumer
+KYM-10421,2025-Q4,Kymzora,0.5 mg,Abdominal pain,No,Not recovered,65+,M,88,Unknown,No,No,Consumer
+KYM-10422,2025-Q4,Kymzora,0.5 mg,Decreased appetite,Yes,Recovered,65+,M,183,Unknown,No,No,Physician
+KYM-10423,2025-Q4,Kymzora,0.5 mg,Headache,No,Unknown,18-44,M,,No,No,Yes,Physician
+KYM-10424,2025-Q4,Kymzora,0.5 mg,Abdominal pain,No,Not recovered,65+,M,45,Unknown,Unknown,No,Consumer
+KYM-10425,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,11,No,Yes,No,Physician
+KYM-10426,2025-Q4,Kymzora,0.5 mg,Headache,No,Recovered,45-64,F,143,No,No,Yes,Physician
+KYM-10427,2025-Q4,Kymzora,0.5 mg,Abdominal pain,No,Recovered,45-64,M,113,No,Yes,No,Physician
+KYM-10428,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,65+,M,170,No,Yes,No,Physician
+KYM-10429,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Not recovered,45-64,F,106,No,No,No,Consumer
+KYM-10430,2025-Q4,Kymzora,0.5 mg,Abdominal pain,Yes,Unknown,45-64,M,194,Unknown,Unknown,No,Consumer
+KYM-10431,2025-Q4,Kymzora,0.5 mg,Diarrhoea,Yes,Recovered,45-64,F,,Yes,No,No,Physician
+KYM-10432,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,52,No,No,Yes,Consumer
+KYM-10433,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,65+,M,,No,Unknown,No,Physician
+KYM-10434,2025-Q4,Kymzora,0.5 mg,Dyspepsia,No,Recovered,18-44,F,165,No,Yes,Yes,Consumer
+KYM-10435,2025-Q4,Kymzora,0.5 mg,Dyspepsia,No,Unknown,18-44,M,185,Yes,Yes,No,Consumer
+KYM-10436,2025-Q4,Kymzora,0.5 mg,Fatigue,No,Unknown,65+,F,158,Unknown,Yes,No,Consumer
+KYM-10437,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,F,87,Unknown,No,No,Physician
+KYM-10438,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,F,72,Unknown,No,No,Consumer
+KYM-10439,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Recovering,65+,F,91,No,No,No,Physician
+KYM-10440,2025-Q4,Kymzora,0.5 mg,Constipation,No,Unknown,45-64,M,114,No,No,Yes,Physician
+KYM-10441,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,184,Unknown,Yes,No,Consumer
+KYM-10442,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,Unknown,M,82,No,No,No,Physician
+KYM-10443,2025-Q4,Kymzora,0.5 mg,Vomiting,No,Unknown,45-64,F,,Unknown,No,Yes,Physician
+KYM-10444,2025-Q4,Kymzora,0.5 mg,Nausea,No,Unknown,18-44,F,,Unknown,Yes,No,Pharmacist
+KYM-10445,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Recovered,65+,F,154,No,No,No,Consumer
+KYM-10446,2025-Q4,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,F,39,No,Yes,No,Consumer
+KYM-10447,2025-Q4,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,93,Unknown,No,No,Physician
+KYM-10448,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Unknown,45-64,M,76,No,No,Yes,Consumer
+KYM-10449,2025-Q4,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,M,,No,Yes,No,Physician
+KYM-10450,2025-Q4,Kymzora,0.5 mg,Fatigue,No,Recovering,65+,F,,Unknown,No,Yes,Physician
+KYM-10451,2025-Q4,Kymzora,0.5 mg,Fatigue,Yes,Recovered,45-64,F,137,Unknown,No,No,Physician
+KYM-10452,2025-Q4,Kymzora,0.5 mg,Vomiting,No,Unknown,65+,M,,Unknown,Unknown,No,Consumer
+KYM-10453,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,M,,No,No,No,Pharmacist
+KYM-10454,2025-Q4,Kymzora,0.5 mg,Headache,No,Recovered,45-64,M,,Unknown,No,Yes,Consumer
+KYM-10455,2025-Q4,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,M,,Unknown,No,Yes,Consumer
+KYM-10456,2025-Q4,Kymzora,0.5 mg,Pancreatitis,Yes,Unknown,Unknown,F,113,No,No,No,Pharmacist
+KYM-10457,2025-Q4,Kymzora,0.5 mg,Dyspepsia,No,Recovered,18-44,F,96,No,Unknown,Yes,Pharmacist
+KYM-10458,2025-Q4,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,F,95,No,No,No,Consumer
+KYM-10459,2025-Q4,Kymzora,0.5 mg,Abdominal pain,No,Unknown,Unknown,F,16,No,No,Yes,Consumer
+KYM-10460,2025-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,45-64,F,66,Unknown,Yes,No,Consumer
+KYM-10461,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Recovering,45-64,F,107,No,Yes,No,Physician
+KYM-10462,2025-Q4,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,F,137,No,Unknown,No,Pharmacist
+KYM-10463,2025-Q4,Kymzora,0.5 mg,Injection site reaction,No,Recovering,Unknown,M,,No,Unknown,No,Consumer
+KYM-10464,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Unknown,45-64,F,,No,Unknown,Yes,Consumer
+KYM-10465,2025-Q4,Kymzora,0.5 mg,Fatigue,No,Recovering,18-44,M,34,Yes,Yes,Yes,Consumer
+KYM-10466,2025-Q4,Kymzora,0.5 mg,Abdominal pain,No,Recovered,65+,M,95,Unknown,Yes,No,Physician
+KYM-10467,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,149,Unknown,No,No,Pharmacist
+KYM-10468,2025-Q4,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,M,196,Unknown,No,No,Physician
+KYM-10469,2025-Q4,Kymzora,0.5 mg,Dyspepsia,No,Unknown,45-64,F,93,No,No,No,Physician
+KYM-10470,2025-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,45-64,M,189,No,No,No,Physician
+KYM-10471,2025-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,45-64,F,47,Unknown,Unknown,Yes,Physician
+KYM-10472,2025-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,65+,F,52,Yes,Unknown,No,Pharmacist
+KYM-10473,2025-Q4,Kymzora,0.5 mg,Constipation,No,Recovering,45-64,M,,Unknown,Unknown,No,Physician
+KYM-10474,2025-Q4,Kymzora,0.5 mg,Injection site reaction,No,Recovering,Unknown,M,23,No,No,No,Pharmacist
+KYM-10475,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,118,No,Unknown,No,Consumer
+KYM-10476,2025-Q4,Kymzora,0.5 mg,Diarrhoea,Yes,Not recovered,45-64,M,161,Unknown,No,Yes,Physician
+KYM-10477,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Unknown,45-64,F,32,Unknown,No,No,Pharmacist
+KYM-10478,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Recovering,18-44,F,131,Unknown,Unknown,No,Literature
+KYM-10479,2025-Q4,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,F,174,Unknown,No,No,Physician
+KYM-10480,2025-Q4,Kymzora,0.5 mg,Abdominal pain,No,Recovered,45-64,M,147,Unknown,No,No,Consumer
+KYM-10481,2025-Q4,Kymzora,0.5 mg,Fatigue,No,Recovered,65+,M,,Unknown,No,No,Physician
+KYM-10482,2025-Q4,Kymzora,0.5 mg,Fatigue,No,Recovering,45-64,F,99,Unknown,No,No,Consumer
+KYM-10483,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Not recovered,45-64,F,59,Unknown,No,Yes,Physician
+KYM-10484,2025-Q4,Kymzora,0.5 mg,Nausea,No,Unknown,65+,F,192,No,Unknown,No,Physician
+KYM-10485,2025-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,45-64,F,,No,No,No,Literature
+KYM-10486,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,24,Yes,No,No,Physician
+KYM-10487,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,,No,Yes,No,Consumer
+KYM-10488,2025-Q4,Kymzora,0.5 mg,Nausea,No,Unknown,65+,M,35,Unknown,No,No,Literature
+KYM-10489,2025-Q4,Kymzora,0.5 mg,Injection site reaction,No,Unknown,45-64,M,166,No,No,Yes,Consumer
+KYM-10490,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,,No,No,No,Physician
+KYM-10491,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovered,18-44,F,7,Unknown,Unknown,No,Physician
+KYM-10492,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Recovered,18-44,F,80,Unknown,Unknown,Yes,Consumer
+KYM-10493,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Unknown,45-64,M,,Unknown,No,No,Physician
+KYM-10494,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,65+,F,96,Unknown,No,No,Physician
+KYM-10495,2025-Q4,Kymzora,0.5 mg,Constipation,No,Not recovered,45-64,M,,Unknown,No,No,Consumer
+KYM-10496,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,78,No,Yes,No,Physician
+KYM-10497,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,112,No,No,No,Pharmacist
+KYM-10498,2025-Q4,Kymzora,0.5 mg,Dyspepsia,No,Recovering,45-64,F,135,No,No,No,Physician
+KYM-10499,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,M,,Unknown,Yes,Yes,Consumer
+KYM-10500,2025-Q4,Kymzora,0.5 mg,Abdominal pain,No,Unknown,65+,M,144,Unknown,Unknown,No,Physician
+KYM-10501,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,18-44,M,85,Unknown,Unknown,No,Physician
+KYM-10502,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Unknown,18-44,F,33,Unknown,Yes,No,Pharmacist
+KYM-10503,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,65+,M,,No,Unknown,No,Literature
+KYM-10504,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,45,No,Yes,Yes,Literature
+KYM-10505,2025-Q4,Kymzora,0.5 mg,Nausea,No,Not recovered,18-44,M,21,Unknown,Yes,Yes,Literature
+KYM-10506,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,F,,Unknown,No,Yes,Pharmacist
+KYM-10507,2025-Q4,Kymzora,0.5 mg,Constipation,Yes,Recovering,18-44,F,198,No,No,No,Physician
+KYM-10508,2025-Q4,Kymzora,0.5 mg,Injection site reaction,No,Unknown,45-64,M,44,Unknown,Yes,No,Physician
+KYM-10509,2025-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Not recovered,45-64,M,105,Unknown,Unknown,No,Physician
+KYM-10510,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,Unknown,F,80,Unknown,Yes,No,Consumer
+KYM-10511,2025-Q4,Kymzora,0.5 mg,Rash,No,Recovered,65+,M,,Unknown,No,No,Consumer
+KYM-10512,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovering,45-64,F,103,Unknown,Yes,No,Physician
+KYM-10513,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Recovered,18-44,F,187,No,No,No,Pharmacist
+KYM-10514,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,37,Unknown,Yes,No,Physician
+KYM-10515,2025-Q4,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,M,42,No,No,Yes,Physician
+KYM-10516,2025-Q4,Kymzora,0.5 mg,Dyspepsia,Yes,Recovering,65+,F,,No,No,Yes,Consumer
+KYM-10517,2025-Q4,Kymzora,0.5 mg,Vomiting,No,Recovering,65+,F,19,No,No,No,Physician
+KYM-10518,2025-Q4,Kymzora,0.5 mg,Diarrhoea,Yes,Recovered,45-64,F,76,No,No,Yes,Physician
+KYM-10519,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,194,No,No,No,Pharmacist
+KYM-10520,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,M,101,Unknown,No,No,Physician
+KYM-10521,2025-Q4,Kymzora,0.5 mg,Dyspepsia,No,Recovered,18-44,F,195,No,Yes,Yes,Physician
+KYM-10522,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Unknown,Unknown,M,183,No,Yes,No,Consumer
+KYM-10523,2025-Q4,Kymzora,0.5 mg,Injection site reaction,No,Not recovered,65+,F,175,Unknown,No,No,Physician
+KYM-10524,2025-Q4,Kymzora,0.5 mg,Nausea,Yes,Recovered,45-64,F,141,No,Yes,No,Consumer
+KYM-10525,2025-Q4,Kymzora,0.5 mg,Decreased appetite,No,Recovered,18-44,F,135,Unknown,No,No,Literature
+KYM-10526,2025-Q4,Kymzora,0.5 mg,Abdominal pain,No,Unknown,18-44,M,,Unknown,Yes,No,Physician
+KYM-10527,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovering,45-64,M,162,Unknown,No,Yes,Physician
+KYM-10528,2025-Q4,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,52,Yes,Yes,Yes,Physician
+KYM-10529,2025-Q4,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,65+,M,,Unknown,No,Yes,Physician
+KYM-10530,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovered,65+,M,,Unknown,Yes,No,Consumer
+KYM-10531,2025-Q4,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,M,,Yes,No,No,Physician
+KYM-10532,2025-Q4,Kymzora,0.5 mg,Headache,No,Recovered,65+,M,27,Unknown,Yes,No,Physician
+KYM-10533,2025-Q4,Kymzora,0.5 mg,Injection site reaction,No,Unknown,45-64,M,,No,Yes,No,Pharmacist
+KYM-10534,2025-Q4,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,138,No,Unknown,No,Pharmacist
+KYM-10535,2025-Q4,Kymzora,0.5 mg,Injection site reaction,No,Unknown,45-64,F,98,No,No,Yes,Physician
+KYM-10536,2025-Q4,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,179,No,No,Yes,Physician
+KYM-10537,2025-Q4,Kymzora,0.5 mg,Abdominal pain,No,Recovered,18-44,M,,No,No,No,Consumer
+KYM-10538,2026-Q1,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,45-64,M,3,Unknown,Unknown,No,Physician
+KYM-10539,2026-Q1,Kymzora,1 mg,Vomiting,No,Recovered,18-44,F,,No,No,No,Physician
+KYM-10540,2026-Q1,Kymzora,1 mg,Nausea,No,Unknown,65+,F,14,Unknown,No,Yes,Consumer
+KYM-10541,2026-Q1,Kymzora,1 mg,Nausea,No,Recovering,45-64,F,59,Unknown,Yes,Yes,Consumer
+KYM-10542,2026-Q1,Kymzora,0.5 mg,Nausea,No,Recovering,65+,M,47,Unknown,No,No,Consumer
+KYM-10543,2026-Q1,Kymzora,1 mg,Nausea,No,Recovering,45-64,M,38,No,No,No,Physician
+KYM-10544,2026-Q1,Kymzora,0.5 mg,Dyspepsia,No,Unknown,65+,F,15,Unknown,Unknown,Yes,Pharmacist
+KYM-10545,2026-Q1,Kymzora,1 mg,Injection site reaction,No,Unknown,18-44,F,,No,No,No,Physician
+KYM-10546,2026-Q1,Kymzora,1 mg,Dyspepsia,No,Unknown,18-44,M,69,No,No,No,Physician
+KYM-10547,2026-Q1,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,F,,Unknown,Unknown,No,Consumer
+KYM-10548,2026-Q1,Kymzora,1 mg,Nausea,Yes,Recovered,65+,F,101,Unknown,Unknown,No,Consumer
+KYM-10549,2026-Q1,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,,No,No,Yes,Pharmacist
+KYM-10550,2026-Q1,Kymzora,1 mg,Dyspepsia,No,Recovered,18-44,F,107,No,No,No,Physician
+KYM-10551,2026-Q1,Kymzora,1 mg,Decreased appetite,No,Recovered,45-64,M,166,Unknown,Yes,Yes,Physician
+KYM-10552,2026-Q1,Kymzora,0.5 mg,Fatigue,No,Recovering,45-64,M,145,No,Yes,Yes,Pharmacist
+KYM-10553,2026-Q1,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,,Yes,No,No,Consumer
+KYM-10554,2026-Q1,Kymzora,1 mg,Injection site reaction,No,Recovered,45-64,M,,No,Yes,No,Physician
+KYM-10555,2026-Q1,Kymzora,1 mg,Vomiting,No,Unknown,18-44,M,159,Unknown,No,No,Physician
+KYM-10556,2026-Q1,Kymzora,0.5 mg,Constipation,No,Recovering,45-64,F,41,Yes,No,No,Consumer
+KYM-10557,2026-Q1,Kymzora,1 mg,Abdominal pain,No,Recovered,45-64,M,19,Unknown,No,Yes,Consumer
+KYM-10558,2026-Q1,Kymzora,1 mg,Hypoglycaemia,No,Recovered,Unknown,M,110,No,Unknown,No,Literature
+KYM-10559,2026-Q1,Kymzora,0.5 mg,Nausea,No,Recovered,Unknown,M,42,Unknown,Yes,Yes,Consumer
+KYM-10560,2026-Q1,Kymzora,1 mg,Nausea,No,Unknown,45-64,M,4,Unknown,No,Yes,Consumer
+KYM-10561,2026-Q1,Kymzora,1 mg,Injection site reaction,No,Unknown,18-44,F,112,Unknown,Yes,No,Pharmacist
+KYM-10562,2026-Q1,Kymzora,1 mg,Nausea,No,Recovering,65+,F,114,No,Yes,No,Physician
+KYM-10563,2026-Q1,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,F,49,No,Unknown,No,Consumer
+KYM-10564,2026-Q1,Kymzora,1 mg,Nausea,No,Recovered,45-64,M,193,Unknown,No,No,Physician
+KYM-10565,2026-Q1,Kymzora,0.5 mg,Headache,No,Unknown,45-64,F,,Unknown,Unknown,No,Physician
+KYM-10566,2026-Q1,Kymzora,0.5 mg,Injection site reaction,No,Recovering,Unknown,M,12,No,No,Yes,Physician
+KYM-10567,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Unknown,45-64,F,163,Yes,No,Yes,Pharmacist
+KYM-10568,2026-Q1,Kymzora,0.5 mg,Pancreatitis,Yes,Recovered,65+,M,189,Yes,Yes,No,Consumer
+KYM-10569,2026-Q1,Kymzora,1 mg,Dyspepsia,No,Unknown,45-64,M,190,No,No,Yes,Consumer
+KYM-10570,2026-Q1,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,171,No,Yes,No,Consumer
+KYM-10571,2026-Q1,Kymzora,0.5 mg,Abdominal pain,Yes,Recovered,65+,M,99,No,No,No,Pharmacist
+KYM-10572,2026-Q1,Kymzora,1 mg,Fatigue,No,Recovered,45-64,M,128,Unknown,Yes,No,Consumer
+KYM-10573,2026-Q1,Kymzora,1 mg,Fatigue,No,Recovered,Unknown,M,109,No,No,No,Physician
+KYM-10574,2026-Q1,Kymzora,1 mg,Headache,No,Recovering,45-64,F,28,No,Unknown,No,Consumer
+KYM-10575,2026-Q1,Kymzora,0.5 mg,Abdominal pain,No,Unknown,45-64,M,184,Unknown,No,No,Consumer
+KYM-10576,2026-Q1,Kymzora,1 mg,Vomiting,No,Not recovered,65+,F,58,Unknown,No,No,Physician
+KYM-10577,2026-Q1,Kymzora,1 mg,Headache,No,Recovered,45-64,F,59,Unknown,Yes,No,Physician
+KYM-10578,2026-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovering,45-64,F,157,Unknown,Unknown,No,Physician
+KYM-10579,2026-Q1,Kymzora,0.5 mg,Constipation,No,Recovered,18-44,M,152,Yes,No,Yes,Physician
+KYM-10580,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Recovered,65+,F,74,No,Yes,No,Physician
+KYM-10581,2026-Q1,Kymzora,1 mg,Vomiting,No,Unknown,45-64,F,,No,Unknown,No,Physician
+KYM-10582,2026-Q1,Kymzora,1 mg,Nausea,No,Recovered,45-64,F,192,Unknown,No,Yes,Physician
+KYM-10583,2026-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,53,No,No,Yes,Consumer
+KYM-10584,2026-Q1,Kymzora,0.5 mg,Nausea,Yes,Recovered,45-64,F,73,Unknown,No,No,Physician
+KYM-10585,2026-Q1,Kymzora,0.5 mg,Abdominal pain,No,Recovering,65+,F,90,Unknown,No,No,Physician
+KYM-10586,2026-Q1,Kymzora,0.5 mg,Hypoglycaemia,No,Unknown,45-64,M,27,No,Unknown,No,Consumer
+KYM-10587,2026-Q1,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,M,32,Unknown,No,No,Physician
+KYM-10588,2026-Q1,Kymzora,0.5 mg,Fatigue,No,Recovering,65+,F,50,No,Unknown,No,Physician
+KYM-10589,2026-Q1,Kymzora,0.5 mg,Dyspepsia,No,Recovered,Unknown,M,168,No,Unknown,No,Pharmacist
+KYM-10590,2026-Q1,Kymzora,0.5 mg,Headache,No,Recovered,45-64,F,,No,Unknown,No,Consumer
+KYM-10591,2026-Q1,Kymzora,0.5 mg,Decreased appetite,No,Not recovered,18-44,F,164,Unknown,Yes,Yes,Physician
+KYM-10592,2026-Q1,Kymzora,0.5 mg,Headache,No,Recovered,45-64,F,197,Unknown,No,No,Consumer
+KYM-10593,2026-Q1,Kymzora,1 mg,Nausea,No,Recovered,65+,F,161,No,Yes,No,Consumer
+KYM-10594,2026-Q1,Kymzora,1 mg,Headache,No,Unknown,45-64,M,146,Unknown,Unknown,No,Consumer
+KYM-10595,2026-Q1,Kymzora,1 mg,Hypoglycaemia,No,Unknown,18-44,F,174,No,No,No,Consumer
+KYM-10596,2026-Q1,Kymzora,1 mg,Pancreatitis,No,Not recovered,Unknown,M,104,Unknown,Yes,Yes,Physician
+KYM-10597,2026-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,175,Unknown,Yes,Yes,Consumer
+KYM-10598,2026-Q1,Kymzora,1 mg,Vomiting,No,Unknown,45-64,F,132,No,Yes,No,Consumer
+KYM-10599,2026-Q1,Kymzora,0.5 mg,Headache,No,Recovered,65+,F,,No,Unknown,Yes,Physician
+KYM-10600,2026-Q1,Kymzora,1 mg,Fatigue,No,Unknown,65+,M,111,Unknown,Yes,Yes,Physician
+KYM-10601,2026-Q1,Kymzora,0.5 mg,Injection site reaction,No,Recovered,18-44,M,117,Yes,Unknown,Yes,Pharmacist
+KYM-10602,2026-Q1,Kymzora,0.5 mg,Diarrhoea,Yes,Recovering,Unknown,M,115,Unknown,No,Yes,Pharmacist
+KYM-10603,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Recovering,45-64,F,79,No,Yes,No,Physician
+KYM-10604,2026-Q1,Kymzora,1 mg,Diarrhoea,Yes,Unknown,45-64,M,,No,No,No,Physician
+KYM-10605,2026-Q1,Kymzora,1 mg,Dyspepsia,No,Recovering,45-64,F,66,Unknown,No,No,Physician
+KYM-10606,2026-Q1,Kymzora,1 mg,Vomiting,No,Recovered,65+,F,23,Unknown,No,Yes,Consumer
+KYM-10607,2026-Q1,Kymzora,0.5 mg,Injection site reaction,No,Not recovered,45-64,M,183,No,No,No,Physician
+KYM-10608,2026-Q1,Kymzora,1 mg,Rash,No,Recovering,45-64,M,160,Unknown,No,No,Consumer
+KYM-10609,2026-Q1,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,M,92,Unknown,No,Yes,Pharmacist
+KYM-10610,2026-Q1,Kymzora,1 mg,Vomiting,No,Recovering,65+,M,72,Unknown,No,No,Consumer
+KYM-10611,2026-Q1,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,5,Unknown,No,No,Consumer
+KYM-10612,2026-Q1,Kymzora,0.5 mg,Vomiting,No,Recovered,18-44,F,4,Yes,Yes,No,Consumer
+KYM-10613,2026-Q1,Kymzora,1 mg,Abdominal pain,No,Recovering,65+,M,105,No,No,Yes,Physician
+KYM-10614,2026-Q1,Kymzora,0.5 mg,Nausea,No,Not recovered,45-64,F,176,No,No,No,Physician
+KYM-10615,2026-Q1,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,65+,F,,No,Unknown,Yes,Consumer
+KYM-10616,2026-Q1,Kymzora,0.5 mg,Decreased appetite,No,Recovering,65+,M,82,Unknown,Unknown,Yes,Consumer
+KYM-10617,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Recovering,45-64,M,31,No,Unknown,Yes,Consumer
+KYM-10618,2026-Q1,Kymzora,1 mg,Nausea,No,Recovered,65+,F,57,No,No,Yes,Pharmacist
+KYM-10619,2026-Q1,Kymzora,0.5 mg,Injection site reaction,No,Unknown,65+,F,177,No,No,No,Physician
+KYM-10620,2026-Q1,Kymzora,0.5 mg,Injection site reaction,Yes,Unknown,18-44,F,145,No,No,Yes,Physician
+KYM-10621,2026-Q1,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,M,,No,No,No,Pharmacist
+KYM-10622,2026-Q1,Kymzora,1 mg,Nausea,No,Recovering,45-64,F,111,No,No,No,Consumer
+KYM-10623,2026-Q1,Kymzora,0.5 mg,Rash,No,Recovering,45-64,M,193,Yes,Yes,No,Consumer
+KYM-10624,2026-Q1,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,45-64,M,65,No,No,No,Consumer
+KYM-10625,2026-Q1,Kymzora,0.5 mg,Constipation,No,Recovered,Unknown,F,,No,Yes,Yes,Physician
+KYM-10626,2026-Q1,Kymzora,1 mg,Vomiting,No,Unknown,45-64,F,89,Unknown,No,Yes,Consumer
+KYM-10627,2026-Q1,Kymzora,1 mg,Dyspepsia,No,Recovered,65+,M,176,No,No,Yes,Physician
+KYM-10628,2026-Q1,Kymzora,1 mg,Vomiting,No,Recovered,45-64,M,188,No,Yes,Yes,Physician
+KYM-10629,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Recovered,45-64,M,,No,Yes,No,Pharmacist
+KYM-10630,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Recovered,45-64,F,172,No,Yes,Yes,Physician
+KYM-10631,2026-Q1,Kymzora,1 mg,Pancreatitis,No,Recovered,65+,F,19,Unknown,Unknown,Yes,Physician
+KYM-10632,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Unknown,45-64,F,149,Yes,Yes,No,Literature
+KYM-10633,2026-Q1,Kymzora,0.5 mg,Diarrhoea,No,Unknown,65+,F,138,Yes,No,No,Consumer
+KYM-10634,2026-Q1,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,M,108,Unknown,No,No,Consumer
+KYM-10635,2026-Q1,Kymzora,1 mg,Injection site reaction,No,Recovered,65+,F,58,No,Yes,No,Pharmacist
+KYM-10636,2026-Q1,Kymzora,0.5 mg,Nausea,No,Recovering,18-44,F,66,Unknown,No,Yes,Consumer
+KYM-10637,2026-Q1,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,M,98,No,Yes,No,Physician
+KYM-10638,2026-Q1,Kymzora,0.5 mg,Diarrhoea,No,Not recovered,45-64,F,,Unknown,No,Yes,Physician
+KYM-10639,2026-Q1,Kymzora,1 mg,Rash,No,Recovered,18-44,M,171,Unknown,No,No,Consumer
+KYM-10640,2026-Q1,Kymzora,1 mg,Headache,No,Recovered,18-44,M,28,Unknown,Unknown,Yes,Physician
+KYM-10641,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Recovered,65+,F,164,Unknown,No,No,Physician
+KYM-10642,2026-Q1,Kymzora,0.5 mg,Decreased appetite,No,Unknown,65+,M,21,Unknown,Unknown,No,Literature
+KYM-10643,2026-Q1,Kymzora,1 mg,Pancreatitis,Yes,Recovering,65+,M,76,Unknown,No,Yes,Physician
+KYM-10644,2026-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,6,No,No,Yes,Pharmacist
+KYM-10645,2026-Q1,Kymzora,0.5 mg,Injection site reaction,No,Unknown,45-64,M,155,No,No,No,Physician
+KYM-10646,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Recovering,65+,F,124,Unknown,No,Yes,Consumer
+KYM-10647,2026-Q1,Kymzora,1 mg,Vomiting,No,Recovering,45-64,F,107,No,Unknown,No,Consumer
+KYM-10648,2026-Q1,Kymzora,1 mg,Vomiting,No,Recovered,65+,M,153,No,Yes,No,Literature
+KYM-10649,2026-Q1,Kymzora,1 mg,Nausea,No,Recovering,18-44,F,15,No,No,No,Consumer
+KYM-10650,2026-Q1,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,M,57,No,No,Yes,Literature
+KYM-10651,2026-Q1,Kymzora,0.5 mg,Abdominal pain,No,Recovered,45-64,M,87,Unknown,Yes,No,Physician
+KYM-10652,2026-Q1,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,18-44,M,156,No,Yes,No,Consumer
+KYM-10653,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Unknown,45-64,F,34,Unknown,Yes,Yes,Physician
+KYM-10654,2026-Q1,Kymzora,1 mg,Headache,Yes,Recovering,45-64,M,92,No,Unknown,No,Pharmacist
+KYM-10655,2026-Q1,Kymzora,0.5 mg,Headache,No,Recovering,65+,F,41,No,Unknown,No,Physician
+KYM-10656,2026-Q1,Kymzora,0.5 mg,Vomiting,No,Unknown,45-64,M,31,Unknown,Unknown,No,Pharmacist
+KYM-10657,2026-Q1,Kymzora,0.5 mg,Fatigue,No,Unknown,65+,M,113,No,Unknown,No,Pharmacist
+KYM-10658,2026-Q1,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,M,28,Unknown,Yes,No,Pharmacist
+KYM-10659,2026-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,F,42,No,No,Yes,Consumer
+KYM-10660,2026-Q1,Kymzora,0.5 mg,Headache,No,Unknown,45-64,M,68,No,No,Yes,Consumer
+KYM-10661,2026-Q1,Kymzora,0.5 mg,Dyspepsia,No,Recovered,65+,M,57,No,Unknown,Yes,Consumer
+KYM-10662,2026-Q1,Kymzora,1 mg,Nausea,No,Not recovered,18-44,M,188,Unknown,No,No,Physician
+KYM-10663,2026-Q1,Kymzora,1 mg,Nausea,No,Recovered,45-64,M,65,Yes,No,No,Consumer
+KYM-10664,2026-Q1,Kymzora,1 mg,Injection site reaction,No,Not recovered,18-44,F,31,No,Yes,No,Physician
+KYM-10665,2026-Q1,Kymzora,0.5 mg,Hypoglycaemia,No,Unknown,45-64,M,111,Yes,Yes,Yes,Pharmacist
+KYM-10666,2026-Q1,Kymzora,0.5 mg,Injection site reaction,No,Recovering,65+,F,7,No,No,No,Physician
+KYM-10667,2026-Q1,Kymzora,1 mg,Pancreatitis,Yes,Recovering,65+,M,65,No,No,No,Pharmacist
+KYM-10668,2026-Q1,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,190,No,Yes,No,Physician
+KYM-10669,2026-Q1,Kymzora,0.5 mg,Constipation,No,Recovered,18-44,M,76,No,No,No,Physician
+KYM-10670,2026-Q1,Kymzora,1 mg,Nausea,Yes,Recovered,45-64,M,4,No,Unknown,No,Pharmacist
+KYM-10671,2026-Q1,Kymzora,0.5 mg,Abdominal pain,Yes,Unknown,18-44,F,,No,Yes,No,Consumer
+KYM-10672,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Recovering,65+,M,,No,Yes,No,Physician
+KYM-10673,2026-Q1,Kymzora,1 mg,Headache,No,Recovered,45-64,F,,Unknown,No,No,Physician
+KYM-10674,2026-Q1,Kymzora,0.5 mg,Nausea,No,Recovered,65+,F,,Unknown,No,No,Physician
+KYM-10675,2026-Q1,Kymzora,1 mg,Pancreatitis,Yes,Recovered,45-64,F,45,Unknown,Yes,No,Consumer
+KYM-10676,2026-Q1,Kymzora,1 mg,Vomiting,No,Recovered,45-64,M,165,Unknown,Unknown,No,Consumer
+KYM-10677,2026-Q1,Kymzora,1 mg,Abdominal pain,No,Recovering,65+,M,78,Unknown,No,Yes,Consumer
+KYM-10678,2026-Q1,Kymzora,1 mg,Constipation,Yes,Recovered,45-64,M,,No,No,No,Consumer
+KYM-10679,2026-Q1,Kymzora,1 mg,Headache,No,Recovered,45-64,M,145,No,No,Yes,Physician
+KYM-10680,2026-Q1,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,176,No,No,No,Literature
+KYM-10681,2026-Q1,Kymzora,1 mg,Vomiting,No,Recovered,65+,M,12,Unknown,No,No,Consumer
+KYM-10682,2026-Q1,Kymzora,0.5 mg,Abdominal pain,No,Recovered,45-64,F,152,No,Unknown,No,Pharmacist
+KYM-10683,2026-Q1,Kymzora,0.5 mg,Headache,Yes,Unknown,18-44,M,,Unknown,Yes,No,Consumer
+KYM-10684,2026-Q1,Kymzora,0.5 mg,Pancreatitis,Yes,Recovered,18-44,M,,No,Yes,No,Consumer
+KYM-10685,2026-Q1,Kymzora,1 mg,Vomiting,No,Recovered,45-64,M,42,No,No,Yes,Physician
+KYM-10686,2026-Q1,Kymzora,1 mg,Abdominal pain,No,Recovered,65+,F,149,No,Unknown,No,Consumer
+KYM-10687,2026-Q1,Kymzora,0.5 mg,Abdominal pain,No,Unknown,45-64,F,185,Yes,No,No,Physician
+KYM-10688,2026-Q1,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,63,Unknown,No,No,Pharmacist
+KYM-10689,2026-Q1,Kymzora,1 mg,Nausea,No,Recovered,18-44,M,40,No,No,Yes,Consumer
+KYM-10690,2026-Q1,Kymzora,1 mg,Constipation,No,Not recovered,Unknown,M,47,Unknown,Yes,No,Consumer
+KYM-10691,2026-Q1,Kymzora,1 mg,Fatigue,No,Not recovered,18-44,F,166,Unknown,Yes,No,Literature
+KYM-10692,2026-Q1,Kymzora,0.5 mg,Injection site reaction,No,Recovered,65+,M,85,Unknown,No,No,Pharmacist
+KYM-10693,2026-Q1,Kymzora,1 mg,Constipation,No,Recovered,65+,F,130,No,No,No,Physician
+KYM-10694,2026-Q1,Kymzora,1 mg,Nausea,No,Recovered,18-44,F,142,No,Yes,Yes,Pharmacist
+KYM-10695,2026-Q1,Kymzora,1 mg,Injection site reaction,No,Recovered,18-44,F,19,Unknown,Yes,No,Physician
+KYM-10696,2026-Q1,Kymzora,1 mg,Pancreatitis,Yes,Recovering,45-64,M,,Yes,No,No,Consumer
+KYM-10697,2026-Q1,Kymzora,1 mg,Constipation,No,Recovered,65+,M,102,Yes,No,No,Physician
+KYM-10698,2026-Q1,Kymzora,0.5 mg,Pancreatitis,No,Unknown,18-44,F,184,Unknown,Yes,Yes,Pharmacist
+KYM-10699,2026-Q1,Kymzora,0.5 mg,Nausea,No,Unknown,65+,M,140,Unknown,No,No,Consumer
+KYM-10700,2026-Q1,Kymzora,1 mg,Nausea,No,Unknown,18-44,F,108,Unknown,No,Yes,Physician
+KYM-10701,2026-Q1,Kymzora,0.5 mg,Abdominal pain,No,Recovering,45-64,M,116,Yes,No,No,Consumer
+KYM-10702,2026-Q1,Kymzora,1 mg,Dyspepsia,No,Recovering,45-64,M,82,Unknown,No,Yes,Physician
+KYM-10703,2026-Q1,Kymzora,1 mg,Constipation,No,Recovering,18-44,F,179,Unknown,No,Yes,Physician
+KYM-10704,2026-Q1,Kymzora,1 mg,Abdominal pain,No,Recovered,65+,F,50,Unknown,No,Yes,Pharmacist
+KYM-10705,2026-Q1,Kymzora,1 mg,Fatigue,No,Unknown,45-64,M,109,No,Unknown,Yes,Literature
+KYM-10706,2026-Q1,Kymzora,1 mg,Injection site reaction,No,Recovered,45-64,F,,No,No,Yes,Physician
+KYM-10707,2026-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovering,65+,M,156,Unknown,Yes,Yes,Consumer
+KYM-10708,2026-Q1,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,65+,F,55,No,Yes,No,Physician
+KYM-10709,2026-Q1,Kymzora,1 mg,Dyspepsia,No,Recovered,45-64,M,173,Unknown,Unknown,Yes,Physician
+KYM-10710,2026-Q1,Kymzora,0.5 mg,Headache,No,Recovered,45-64,M,55,Unknown,No,No,Physician
+KYM-10711,2026-Q1,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,M,145,No,No,Yes,Physician
+KYM-10712,2026-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,65,Unknown,No,No,Physician
+KYM-10713,2026-Q1,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,F,,Unknown,No,No,Physician
+KYM-10714,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Recovered,45-64,F,24,No,Yes,No,Literature
+KYM-10715,2026-Q1,Kymzora,0.5 mg,Pancreatitis,No,Unknown,45-64,F,127,No,Unknown,No,Physician
+KYM-10716,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Recovered,65+,M,170,Unknown,No,Yes,Pharmacist
+KYM-10717,2026-Q1,Kymzora,1 mg,Diarrhoea,No,Recovered,65+,M,22,No,No,Yes,Consumer
+KYM-10718,2026-Q1,Kymzora,1 mg,Pancreatitis,No,Not recovered,45-64,M,49,Unknown,No,No,Physician
+KYM-10719,2026-Q1,Kymzora,0.5 mg,Diarrhoea,No,Recovering,45-64,F,5,No,Unknown,No,Physician
+KYM-10720,2026-Q1,Kymzora,1 mg,Injection site reaction,No,Recovered,45-64,F,82,No,Yes,No,Consumer
+KYM-10721,2026-Q1,Kymzora,1 mg,Hypoglycaemia,No,Recovered,45-64,M,74,Unknown,No,No,Consumer
+KYM-10722,2026-Q1,Kymzora,1 mg,Dyspepsia,No,Recovered,45-64,F,183,No,No,No,Pharmacist
+KYM-10723,2026-Q1,Kymzora,1 mg,Nausea,Yes,Not recovered,45-64,F,124,No,Yes,No,Consumer
+KYM-10724,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,F,23,No,No,No,Physician
+KYM-10725,2026-Q2,Kymzora,1 mg,Rash,No,Recovering,65+,F,129,Unknown,Yes,No,Consumer
+KYM-10726,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,45-64,M,140,No,Unknown,No,Consumer
+KYM-10727,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovered,18-44,M,28,No,No,No,Consumer
+KYM-10728,2026-Q2,Kymzora,1 mg,Hypoglycaemia,No,Recovered,45-64,F,199,Unknown,No,No,Physician
+KYM-10729,2026-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,M,101,No,No,Yes,Pharmacist
+KYM-10730,2026-Q2,Kymzora,0.5 mg,Constipation,No,Recovering,65+,M,,Unknown,Yes,No,Physician
+KYM-10731,2026-Q2,Kymzora,1 mg,Pancreatitis,Yes,Recovering,45-64,M,32,Yes,No,No,Physician
+KYM-10732,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,18-44,F,65,No,No,No,Consumer
+KYM-10733,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,F,192,Yes,Yes,No,Physician
+KYM-10734,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Recovering,18-44,M,127,Unknown,No,No,Physician
+KYM-10735,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,45-64,M,130,No,No,No,Consumer
+KYM-10736,2026-Q2,Kymzora,1 mg,Decreased appetite,No,Recovered,45-64,F,159,No,Yes,Yes,Consumer
+KYM-10737,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Recovering,45-64,F,120,Unknown,Yes,Yes,Consumer
+KYM-10738,2026-Q2,Kymzora,1 mg,Constipation,No,Recovering,18-44,F,,Yes,Unknown,No,Physician
+KYM-10739,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Unknown,45-64,M,165,No,No,No,Pharmacist
+KYM-10740,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,F,,No,Yes,No,Physician
+KYM-10741,2026-Q2,Kymzora,0.5 mg,Headache,No,Recovered,45-64,F,131,No,Unknown,No,Physician
+KYM-10742,2026-Q2,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,M,184,Unknown,Yes,No,Physician
+KYM-10743,2026-Q2,Kymzora,1 mg,Abdominal pain,No,Recovered,45-64,F,,Unknown,No,No,Consumer
+KYM-10744,2026-Q2,Kymzora,1 mg,Decreased appetite,No,Recovered,65+,M,,Unknown,No,Yes,Pharmacist
+KYM-10745,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovered,18-44,F,179,No,No,No,Physician
+KYM-10746,2026-Q2,Kymzora,1 mg,Pancreatitis,Yes,Recovering,45-64,M,95,Yes,Yes,No,Consumer
+KYM-10747,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovering,18-44,F,87,No,No,No,Physician
+KYM-10748,2026-Q2,Kymzora,1 mg,Dyspepsia,No,Recovered,65+,F,110,Unknown,No,No,Pharmacist
+KYM-10749,2026-Q2,Kymzora,1 mg,Nausea,No,Not recovered,18-44,F,42,No,No,Yes,Physician
+KYM-10750,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Unknown,45-64,M,140,Unknown,Unknown,Yes,Consumer
+KYM-10751,2026-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,18-44,M,42,Unknown,No,No,Pharmacist
+KYM-10752,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovered,18-44,F,123,Unknown,Yes,No,Physician
+KYM-10753,2026-Q2,Kymzora,0.5 mg,Constipation,No,Unknown,45-64,M,120,No,No,No,Pharmacist
+KYM-10754,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Recovered,45-64,M,51,Unknown,No,Yes,Consumer
+KYM-10755,2026-Q2,Kymzora,1 mg,Decreased appetite,No,Recovering,45-64,M,96,No,Yes,Yes,Physician
+KYM-10756,2026-Q2,Kymzora,0.5 mg,Dyspepsia,No,Unknown,45-64,M,11,Unknown,No,Yes,Physician
+KYM-10757,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Recovered,45-64,F,94,Unknown,No,No,Pharmacist
+KYM-10758,2026-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,F,169,Unknown,No,No,Consumer
+KYM-10759,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Recovering,18-44,M,85,No,Yes,Yes,Physician
+KYM-10760,2026-Q2,Kymzora,1 mg,Dyspepsia,Yes,Recovering,18-44,F,79,Yes,No,No,Consumer
+KYM-10761,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovering,18-44,M,33,No,Yes,No,Physician
+KYM-10762,2026-Q2,Kymzora,0.5 mg,Diarrhoea,Yes,Recovering,45-64,M,196,No,Yes,No,Physician
+KYM-10763,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovered,45-64,M,195,No,No,Yes,Physician
+KYM-10764,2026-Q2,Kymzora,1 mg,Nausea,Yes,Unknown,18-44,M,53,Unknown,No,No,Pharmacist
+KYM-10765,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovered,45-64,M,187,No,Yes,No,Physician
+KYM-10766,2026-Q2,Kymzora,1 mg,Vomiting,No,Unknown,45-64,F,132,No,No,No,Consumer
+KYM-10767,2026-Q2,Kymzora,1 mg,Decreased appetite,Yes,Recovered,65+,F,193,No,Yes,No,Consumer
+KYM-10768,2026-Q2,Kymzora,0.5 mg,Constipation,No,Recovering,18-44,F,98,Unknown,Unknown,No,Consumer
+KYM-10769,2026-Q2,Kymzora,1 mg,Fatigue,No,Recovering,45-64,F,147,No,Unknown,No,Physician
+KYM-10770,2026-Q2,Kymzora,0.5 mg,Headache,No,Recovered,18-44,M,55,Unknown,No,No,Physician
+KYM-10771,2026-Q2,Kymzora,0.5 mg,Injection site reaction,No,Unknown,65+,F,112,No,Yes,No,Physician
+KYM-10772,2026-Q2,Kymzora,0.5 mg,Pancreatitis,Yes,Recovered,65+,F,,No,No,No,Physician
+KYM-10773,2026-Q2,Kymzora,1 mg,Constipation,No,Recovered,18-44,F,156,No,No,No,Physician
+KYM-10774,2026-Q2,Kymzora,1 mg,Nausea,No,Recovering,18-44,M,184,Unknown,No,No,Literature
+KYM-10775,2026-Q2,Kymzora,0.5 mg,Abdominal pain,No,Recovered,45-64,M,180,No,Yes,No,Physician
+KYM-10776,2026-Q2,Kymzora,1 mg,Pancreatitis,Yes,Recovered,Unknown,M,,Yes,Yes,No,Consumer
+KYM-10777,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovering,45-64,M,179,No,No,Yes,Physician
+KYM-10778,2026-Q2,Kymzora,0.5 mg,Fatigue,No,Not recovered,45-64,M,135,No,Unknown,No,Physician
+KYM-10779,2026-Q2,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,M,,Unknown,Unknown,Yes,Physician
+KYM-10780,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,167,Unknown,No,No,Consumer
+KYM-10781,2026-Q2,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,F,136,No,Yes,Yes,Physician
+KYM-10782,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Recovering,18-44,M,180,No,Yes,No,Consumer
+KYM-10783,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,18-44,F,87,No,No,No,Consumer
+KYM-10784,2026-Q2,Kymzora,1 mg,Hypoglycaemia,No,Recovered,45-64,F,108,No,No,Yes,Physician
+KYM-10785,2026-Q2,Kymzora,1 mg,Pancreatitis,Yes,Recovered,18-44,F,50,Unknown,Unknown,No,Physician
+KYM-10786,2026-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovering,65+,M,139,No,Unknown,No,Pharmacist
+KYM-10787,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovered,65+,M,169,Unknown,No,No,Literature
+KYM-10788,2026-Q2,Kymzora,1 mg,Headache,No,Recovered,18-44,M,69,No,No,No,Consumer
+KYM-10789,2026-Q2,Kymzora,0.5 mg,Fatigue,Yes,Recovering,45-64,M,19,Unknown,Unknown,No,Pharmacist
+KYM-10790,2026-Q2,Kymzora,1 mg,Decreased appetite,No,Recovered,Unknown,F,,Unknown,Yes,No,Physician
+KYM-10791,2026-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovered,18-44,F,98,Unknown,No,No,Physician
+KYM-10792,2026-Q2,Kymzora,1 mg,Nausea,No,Recovering,45-64,F,11,Unknown,Yes,Yes,Physician
+KYM-10793,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,18-44,M,76,Unknown,Unknown,Yes,Physician
+KYM-10794,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,45-64,M,198,No,No,No,Consumer
+KYM-10795,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Recovering,45-64,M,,No,No,No,Physician
+KYM-10796,2026-Q2,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,F,102,Unknown,Yes,No,Physician
+KYM-10797,2026-Q2,Kymzora,0.5 mg,Fatigue,No,Recovered,65+,M,170,Unknown,No,No,Consumer
+KYM-10798,2026-Q2,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,F,111,Unknown,Unknown,No,Literature
+KYM-10799,2026-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,18-44,F,,Unknown,Unknown,Yes,Consumer
+KYM-10800,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,M,63,No,No,No,Consumer
+KYM-10801,2026-Q2,Kymzora,0.5 mg,Fatigue,No,Recovering,45-64,M,,Unknown,No,No,Physician
+KYM-10802,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovering,45-64,F,77,Yes,No,No,Consumer
+KYM-10803,2026-Q2,Kymzora,1 mg,Vomiting,No,Unknown,Unknown,M,87,No,Yes,No,Physician
+KYM-10804,2026-Q2,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,F,,No,Unknown,Yes,Consumer
+KYM-10805,2026-Q2,Kymzora,1 mg,Decreased appetite,No,Recovering,45-64,F,80,No,Yes,Yes,Physician
+KYM-10806,2026-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,M,58,Unknown,Unknown,Yes,Consumer
+KYM-10807,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,18-44,M,153,Unknown,No,No,Physician
+KYM-10808,2026-Q2,Kymzora,0.5 mg,Nausea,No,Unknown,65+,M,118,No,Yes,No,Consumer
+KYM-10809,2026-Q2,Kymzora,1 mg,Pancreatitis,Yes,Recovering,65+,M,34,Unknown,Yes,Yes,Physician
+KYM-10810,2026-Q2,Kymzora,1 mg,Headache,No,Recovered,45-64,M,44,No,No,No,Pharmacist
+KYM-10811,2026-Q2,Kymzora,1 mg,Nausea,No,Not recovered,18-44,F,77,No,No,No,Physician
+KYM-10812,2026-Q2,Kymzora,0.5 mg,Constipation,No,Recovering,Unknown,M,189,Unknown,No,No,Physician
+KYM-10813,2026-Q2,Kymzora,1 mg,Nausea,No,Unknown,Unknown,F,160,Yes,No,No,Pharmacist
+KYM-10814,2026-Q2,Kymzora,1 mg,Decreased appetite,No,Recovered,65+,F,21,No,No,Yes,Consumer
+KYM-10815,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovering,65+,M,137,Unknown,No,Yes,Physician
+KYM-10816,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,45-64,M,,Unknown,No,No,Physician
+KYM-10817,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Recovered,65+,M,,Unknown,Unknown,Yes,Consumer
+KYM-10818,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,89,No,Yes,No,Physician
+KYM-10819,2026-Q2,Kymzora,1 mg,Nausea,No,Not recovered,18-44,F,140,Yes,No,No,Literature
+KYM-10820,2026-Q2,Kymzora,1 mg,Headache,Yes,Recovering,65+,F,52,No,No,No,Consumer
+KYM-10821,2026-Q2,Kymzora,1 mg,Dyspepsia,No,Recovered,45-64,F,100,No,No,No,Pharmacist
+KYM-10822,2026-Q2,Kymzora,0.5 mg,Headache,No,Recovering,18-44,M,171,No,No,No,Physician
+KYM-10823,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,115,No,No,Yes,Physician
+KYM-10824,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,,Unknown,Unknown,Yes,Physician
+KYM-10825,2026-Q2,Kymzora,1 mg,Diarrhoea,Yes,Recovered,45-64,F,156,No,No,No,Physician
+KYM-10826,2026-Q2,Kymzora,0.5 mg,Fatigue,No,Recovered,18-44,M,74,No,Yes,Yes,Physician
+KYM-10827,2026-Q2,Kymzora,0.5 mg,Decreased appetite,No,Unknown,65+,M,8,No,Yes,No,Consumer
+KYM-10828,2026-Q2,Kymzora,1 mg,Nausea,No,Recovering,65+,F,26,No,Unknown,No,Physician
+KYM-10829,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovered,45-64,M,96,No,No,No,Physician
+KYM-10830,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Unknown,45-64,F,,No,No,No,Physician
+KYM-10831,2026-Q2,Kymzora,1 mg,Decreased appetite,No,Recovered,65+,F,51,Unknown,Yes,Yes,Physician
+KYM-10832,2026-Q2,Kymzora,1 mg,Nausea,Yes,Recovered,45-64,F,133,Unknown,Yes,No,Consumer
+KYM-10833,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,M,,No,Yes,No,Physician
+KYM-10834,2026-Q2,Kymzora,1 mg,Nausea,No,Unknown,45-64,M,124,Unknown,Unknown,No,Pharmacist
+KYM-10835,2026-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Unknown,18-44,F,,No,Yes,No,Physician
+KYM-10836,2026-Q2,Kymzora,0.5 mg,Rash,No,Recovered,45-64,F,133,No,Yes,No,Consumer
+KYM-10837,2026-Q2,Kymzora,0.5 mg,Nausea,Yes,Unknown,65+,M,90,No,No,Yes,Physician
+KYM-10838,2026-Q2,Kymzora,1 mg,Hypoglycaemia,No,Unknown,45-64,F,,No,Unknown,Yes,Consumer
+KYM-10839,2026-Q2,Kymzora,1 mg,Dyspepsia,No,Recovering,45-64,M,92,No,No,No,Physician
+KYM-10840,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovered,45-64,M,66,Unknown,No,No,Consumer
+KYM-10841,2026-Q2,Kymzora,1 mg,Fatigue,No,Recovered,45-64,F,24,No,No,No,Consumer
+KYM-10842,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,174,Unknown,Yes,No,Consumer
+KYM-10843,2026-Q2,Kymzora,1 mg,Vomiting,No,Not recovered,18-44,M,59,No,No,No,Physician
+KYM-10844,2026-Q2,Kymzora,0.5 mg,Fatigue,No,Not recovered,45-64,F,109,No,Yes,No,Physician
+KYM-10845,2026-Q2,Kymzora,1 mg,Vomiting,No,Unknown,45-64,M,,No,No,No,Physician
+KYM-10846,2026-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Unknown,65+,F,199,Unknown,No,Yes,Consumer
+KYM-10847,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovering,18-44,M,115,No,No,No,Consumer
+KYM-10848,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,,Unknown,Yes,Yes,Consumer
+KYM-10849,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,18-44,F,,No,Yes,No,Consumer
+KYM-10850,2026-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,45-64,F,124,Unknown,No,Yes,Consumer
+KYM-10851,2026-Q2,Kymzora,1 mg,Hypoglycaemia,No,Recovered,45-64,M,,No,Unknown,Yes,Literature
+KYM-10852,2026-Q2,Kymzora,1 mg,Rash,No,Recovered,18-44,F,92,No,Unknown,Yes,Physician
+KYM-10853,2026-Q2,Kymzora,0.5 mg,Hypoglycaemia,Yes,Recovered,65+,F,112,Unknown,Unknown,No,Consumer
+KYM-10854,2026-Q2,Kymzora,1 mg,Headache,No,Recovered,65+,F,175,No,No,No,Consumer
+KYM-10855,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,18-44,M,104,Unknown,No,No,Consumer
+KYM-10856,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,45-64,F,191,No,No,No,Physician
+KYM-10857,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,112,No,Yes,No,Physician
+KYM-10858,2026-Q2,Kymzora,1 mg,Fatigue,No,Recovered,65+,F,156,No,No,Yes,Consumer
+KYM-10859,2026-Q2,Kymzora,1 mg,Decreased appetite,No,Recovering,45-64,F,142,Unknown,Yes,Yes,Consumer
+KYM-10860,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,F,94,Unknown,No,No,Pharmacist
+KYM-10861,2026-Q2,Kymzora,0.5 mg,Headache,No,Recovered,45-64,M,7,No,Yes,No,Consumer
+KYM-10862,2026-Q2,Kymzora,1 mg,Rash,No,Recovered,45-64,M,11,Unknown,No,No,Consumer
+KYM-10863,2026-Q2,Kymzora,1 mg,Dyspepsia,No,Unknown,45-64,F,,No,Yes,No,Physician
+KYM-10864,2026-Q2,Kymzora,1 mg,Vomiting,No,Not recovered,18-44,M,179,No,Yes,No,Consumer
+KYM-10865,2026-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,65+,M,40,No,No,No,Consumer
+KYM-10866,2026-Q2,Kymzora,0.5 mg,Injection site reaction,No,Unknown,45-64,F,91,No,No,No,Consumer
+KYM-10867,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovering,65+,M,55,No,No,No,Physician
+KYM-10868,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Unknown,45-64,F,185,Unknown,Unknown,Yes,Physician
+KYM-10869,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,18-44,F,,No,No,Yes,Consumer
+KYM-10870,2026-Q2,Kymzora,1 mg,Constipation,No,Recovering,18-44,M,34,Unknown,No,No,Consumer
+KYM-10871,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovering,65+,F,,No,No,No,Consumer
+KYM-10872,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,65+,M,143,No,Unknown,Yes,Pharmacist
+KYM-10873,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,105,Unknown,Yes,Yes,Consumer
+KYM-10874,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,160,Unknown,No,No,Consumer
+KYM-10875,2026-Q2,Kymzora,1 mg,Nausea,No,Unknown,18-44,M,63,No,No,No,Consumer
+KYM-10876,2026-Q2,Kymzora,1 mg,Fatigue,No,Recovered,18-44,M,91,Unknown,Unknown,Yes,Physician
+KYM-10877,2026-Q2,Kymzora,1 mg,Dyspepsia,No,Recovered,45-64,M,,No,Unknown,Yes,Consumer
+KYM-10878,2026-Q2,Kymzora,1 mg,Nausea,No,Unknown,18-44,M,41,Unknown,No,No,Literature
+KYM-10879,2026-Q2,Kymzora,1 mg,Constipation,No,Recovered,18-44,M,180,Unknown,Unknown,Yes,Pharmacist
+KYM-10880,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Recovering,18-44,M,155,Unknown,No,No,Pharmacist
+KYM-10881,2026-Q2,Kymzora,1 mg,Abdominal pain,No,Recovered,45-64,F,,Unknown,No,Yes,Consumer
+KYM-10882,2026-Q2,Kymzora,0.5 mg,Fatigue,No,Recovering,18-44,F,82,Yes,Yes,No,Physician
+KYM-10883,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,105,Unknown,Yes,No,Physician
+KYM-10884,2026-Q2,Kymzora,1 mg,Injection site reaction,Yes,Recovered,18-44,F,147,Unknown,Yes,No,Consumer
+KYM-10885,2026-Q2,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,F,111,Unknown,No,No,Pharmacist
+KYM-10886,2026-Q2,Kymzora,0.5 mg,Abdominal pain,No,Recovered,18-44,M,21,No,No,No,Consumer
+KYM-10887,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,45-64,M,68,No,Yes,No,Consumer
+KYM-10888,2026-Q2,Kymzora,1 mg,Abdominal pain,No,Unknown,65+,M,,Yes,Yes,No,Consumer
+KYM-10889,2026-Q2,Kymzora,1 mg,Headache,No,Recovering,45-64,M,187,Unknown,Yes,No,Consumer
+KYM-10890,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,M,66,No,No,Yes,Physician
+KYM-10891,2026-Q2,Kymzora,0.5 mg,Hypoglycaemia,Yes,Recovered,45-64,F,143,No,Unknown,No,Literature
+KYM-10892,2026-Q2,Kymzora,1 mg,Vomiting,No,Unknown,65+,M,,Unknown,Yes,No,Physician
+KYM-10893,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,F,10,No,Yes,No,Consumer
+KYM-10894,2026-Q2,Kymzora,0.5 mg,Decreased appetite,No,Recovered,65+,F,172,Unknown,Yes,Yes,Physician
+KYM-10895,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovering,45-64,F,30,No,No,No,Physician
+KYM-10896,2026-Q2,Kymzora,1 mg,Nausea,No,Recovering,18-44,F,176,Unknown,No,No,Physician
+KYM-10897,2026-Q2,Kymzora,0.5 mg,Constipation,No,Unknown,Unknown,F,72,Unknown,Yes,No,Physician
+KYM-10898,2026-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,83,Unknown,Yes,No,Consumer
+KYM-10899,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovered,45-64,M,,No,Unknown,No,Consumer
+KYM-10900,2026-Q2,Kymzora,1 mg,Hypoglycaemia,No,Recovered,18-44,F,25,No,No,Yes,Physician
+KYM-10901,2026-Q2,Kymzora,0.5 mg,Dyspepsia,Yes,Recovered,45-64,F,194,Unknown,Unknown,No,Consumer
+KYM-10902,2026-Q2,Kymzora,1 mg,Hypoglycaemia,Yes,Unknown,18-44,M,162,Unknown,No,Yes,Consumer
+KYM-10903,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Unknown,45-64,F,133,No,Unknown,No,Consumer
+KYM-10904,2026-Q2,Kymzora,0.5 mg,Abdominal pain,No,Unknown,65+,M,,No,Unknown,No,Pharmacist
+KYM-10905,2026-Q2,Kymzora,1 mg,Pancreatitis,No,Not recovered,18-44,M,127,Yes,No,Yes,Consumer
+KYM-10906,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,59,Unknown,Yes,No,Physician
+KYM-10907,2026-Q2,Kymzora,0.5 mg,Headache,Yes,Recovered,45-64,M,129,No,No,No,Consumer
+KYM-10908,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,177,No,No,Yes,Physician
+KYM-10909,2026-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovering,65+,F,,Unknown,No,No,Consumer
+KYM-10910,2026-Q2,Kymzora,0.5 mg,Decreased appetite,No,Recovering,18-44,M,98,No,No,No,Physician
+KYM-10911,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,M,162,No,No,No,Physician
+KYM-10912,2026-Q2,Kymzora,1 mg,Fatigue,No,Unknown,65+,M,168,Unknown,No,No,Consumer
+KYM-10913,2026-Q2,Kymzora,0.5 mg,Fatigue,No,Recovering,65+,F,,No,Unknown,No,Consumer
+KYM-10914,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovered,65+,F,107,No,No,Yes,Physician
+KYM-10915,2026-Q2,Kymzora,0.5 mg,Decreased appetite,No,Unknown,18-44,M,85,No,No,No,Consumer
+KYM-10916,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Unknown,45-64,M,187,Unknown,Unknown,No,Pharmacist
+KYM-10917,2026-Q2,Kymzora,1 mg,Headache,No,Recovering,18-44,M,143,Unknown,Yes,Yes,Physician
+KYM-10918,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovered,18-44,M,48,Unknown,Unknown,Yes,Consumer
+KYM-10919,2026-Q2,Kymzora,1 mg,Hypoglycaemia,No,Not recovered,45-64,M,34,No,Yes,No,Physician
+KYM-10920,2026-Q2,Kymzora,1 mg,Hypoglycaemia,No,Unknown,45-64,F,22,Unknown,Yes,No,Pharmacist
+KYM-10921,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovering,65+,F,,No,No,No,Consumer
+KYM-10922,2026-Q2,Kymzora,1 mg,Decreased appetite,No,Unknown,45-64,F,,Yes,No,Yes,Consumer
+KYM-10923,2026-Q2,Kymzora,0.5 mg,Decreased appetite,Yes,Not recovered,45-64,M,,No,No,No,Pharmacist
+KYM-10924,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Not recovered,65+,M,74,No,Unknown,No,Physician
+KYM-10925,2026-Q2,Kymzora,1 mg,Fatigue,No,Recovered,18-44,M,,Unknown,Unknown,No,Physician
+KYM-10926,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,140,Yes,Unknown,No,Physician
+KYM-10927,2026-Q2,Kymzora,0.5 mg,Rash,No,Recovered,45-64,F,141,Unknown,No,No,Consumer
+KYM-10928,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovered,65+,M,174,No,Unknown,No,Consumer
+KYM-10929,2026-Q2,Kymzora,1 mg,Nausea,No,Recovering,65+,M,,No,Unknown,No,Physician
+KYM-10930,2026-Q2,Kymzora,0.5 mg,Fatigue,Yes,Unknown,45-64,F,29,No,No,Yes,Consumer
+KYM-10931,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Unknown,45-64,F,152,No,No,No,Pharmacist
+KYM-10932,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Not recovered,Unknown,M,93,No,Yes,No,Consumer
+KYM-10933,2026-Q2,Kymzora,1 mg,Constipation,No,Unknown,65+,M,93,No,No,No,Pharmacist
+KYM-10934,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,F,25,Yes,Unknown,Yes,Physician
+KYM-10935,2026-Q2,Kymzora,1 mg,Pancreatitis,Yes,Not recovered,45-64,F,,Unknown,Unknown,No,Physician
+KYM-10936,2026-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovering,Unknown,F,76,No,Unknown,No,Physician
+KYM-10937,2026-Q2,Kymzora,1 mg,Nausea,No,Unknown,Unknown,F,130,Unknown,Yes,No,Consumer
+KYM-10938,2026-Q2,Kymzora,1 mg,Nausea,No,Recovering,Unknown,M,,Unknown,Unknown,No,Physician
+KYM-10939,2026-Q2,Kymzora,1 mg,Vomiting,No,Not recovered,65+,M,114,Unknown,No,No,Consumer
+KYM-10940,2026-Q2,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,M,51,No,No,No,Consumer
+KYM-10941,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovering,45-64,M,132,Unknown,No,No,Physician
+KYM-10942,2026-Q2,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,M,58,No,No,No,Consumer
+KYM-10943,2026-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,45-64,M,172,No,No,No,Consumer
+KYM-10944,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Not recovered,65+,M,141,No,Yes,No,Physician
+KYM-10945,2026-Q2,Kymzora,1 mg,Dyspepsia,No,Recovered,65+,F,140,Unknown,Yes,No,Consumer
+KYM-10946,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovering,45-64,F,88,Unknown,Yes,Yes,Physician
+KYM-10947,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,,Unknown,No,Yes,Physician
+KYM-10948,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Recovered,45-64,F,170,No,No,No,Physician
+KYM-10949,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,69,Unknown,Unknown,No,Pharmacist
+KYM-10950,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovered,18-44,F,,Unknown,No,No,Pharmacist
+KYM-10951,2026-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,M,157,Unknown,No,No,Consumer
+KYM-10952,2026-Q2,Kymzora,0.5 mg,Nausea,No,Unknown,65+,F,38,No,Yes,No,Consumer
+KYM-10953,2026-Q2,Kymzora,1 mg,Pancreatitis,No,Not recovered,45-64,F,38,No,No,No,Consumer
+KYM-10954,2026-Q2,Kymzora,1 mg,Nausea,No,Recovering,45-64,F,84,Unknown,No,No,Consumer
+KYM-10955,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovering,45-64,F,17,Unknown,No,Yes,Physician
+KYM-10956,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,65+,M,42,No,No,No,Pharmacist
+KYM-10957,2026-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovering,45-64,M,,Unknown,Yes,No,Consumer
+KYM-10958,2026-Q2,Kymzora,1 mg,Headache,No,Recovering,45-64,F,110,No,Yes,No,Physician
+KYM-10959,2026-Q2,Kymzora,1 mg,Hypoglycaemia,No,Recovered,45-64,F,107,Unknown,No,Yes,Consumer
+KYM-10960,2026-Q2,Kymzora,1 mg,Dyspepsia,No,Recovered,18-44,M,,No,No,No,Consumer
+KYM-10961,2026-Q2,Kymzora,0.5 mg,Headache,No,Recovered,65+,M,121,Unknown,Unknown,No,Physician
+KYM-10962,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovering,45-64,M,30,No,No,Yes,Consumer
+KYM-10963,2026-Q2,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,45-64,M,100,Unknown,No,Yes,Consumer
+KYM-10964,2026-Q2,Kymzora,1 mg,Decreased appetite,No,Recovering,18-44,M,,No,No,Yes,Physician
+KYM-10965,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovered,65+,F,77,Yes,Unknown,No,Consumer
+KYM-10966,2026-Q2,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,161,No,No,No,Consumer
+KYM-10967,2026-Q2,Kymzora,1 mg,Constipation,No,Recovering,18-44,M,158,Unknown,Yes,Yes,Physician
+KYM-10968,2026-Q2,Kymzora,0.5 mg,Nausea,No,Not recovered,45-64,M,107,Unknown,Yes,No,Pharmacist
+KYM-10969,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Not recovered,45-64,M,,Unknown,Yes,No,Consumer
+KYM-10970,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovered,18-44,F,141,Yes,Yes,Yes,Pharmacist
+KYM-10971,2026-Q2,Kymzora,0.5 mg,Diarrhoea,Yes,Recovered,65+,F,,Yes,No,No,Physician
+KYM-10972,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovered,65+,M,139,Unknown,No,Yes,Pharmacist
+KYM-10973,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,20,Unknown,Yes,No,Literature
+KYM-10974,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovered,Unknown,F,43,Unknown,No,No,Physician
+KYM-10975,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Unknown,65+,M,,Unknown,No,No,Consumer
+KYM-10976,2026-Q2,Kymzora,0.5 mg,Headache,No,Recovered,45-64,M,,Unknown,Yes,No,Consumer
+KYM-10977,2026-Q2,Kymzora,1 mg,Dyspepsia,No,Unknown,45-64,F,191,Unknown,No,Yes,Consumer
+KYM-10978,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Recovered,45-64,F,,No,Yes,No,Pharmacist
+KYM-10979,2026-Q2,Kymzora,1 mg,Vomiting,No,Recovered,45-64,M,170,Unknown,No,No,Physician
+KYM-10980,2026-Q2,Kymzora,1 mg,Hypoglycaemia,No,Recovered,45-64,F,185,Unknown,Yes,No,Physician
+KYM-10981,2026-Q2,Kymzora,1 mg,Pancreatitis,Yes,Unknown,45-64,F,,No,No,No,Consumer
+KYM-10982,2026-Q2,Kymzora,1 mg,Headache,No,Recovered,45-64,M,177,No,Yes,No,Consumer
+KYM-10983,2026-Q2,Kymzora,1 mg,Fatigue,No,Unknown,45-64,F,150,Unknown,Yes,Yes,Physician
+KYM-10984,2026-Q2,Kymzora,0.5 mg,Fatigue,No,Recovering,18-44,M,198,Unknown,No,No,Physician
+KYM-10985,2026-Q2,Kymzora,1 mg,Nausea,No,Recovered,45-64,M,194,No,No,No,Physician
+KYM-10986,2026-Q2,Kymzora,0.5 mg,Headache,No,Recovered,65+,F,120,Unknown,No,Yes,Consumer
+KYM-10987,2026-Q2,Kymzora,0.5 mg,Constipation,No,Recovered,18-44,F,185,No,Unknown,Yes,Physician
+KYM-10988,2026-Q2,Kymzora,0.5 mg,Constipation,No,Unknown,45-64,M,8,Unknown,Yes,Yes,Pharmacist
+KYM-10989,2026-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,16,No,Yes,No,Physician
+KYM-10990,2026-Q2,Kymzora,1 mg,Pancreatitis,Yes,Recovered,45-64,F,167,Unknown,Yes,Yes,Physician
+KYM-10991,2026-Q2,Kymzora,1 mg,Nausea,No,Unknown,65+,M,187,No,No,No,Physician
+KYM-10992,2026-Q2,Kymzora,1 mg,Pancreatitis,Yes,Fatal,Unknown,M,,No,No,Yes,Consumer
+KYM-10993,2026-Q2,Kymzora,0.5 mg,Headache,No,Recovered,65+,F,187,No,No,No,Consumer
+KYM-10994,2026-Q2,Kymzora,1 mg,Decreased appetite,No,Unknown,Unknown,F,,Unknown,No,No,Physician
+KYM-10995,2026-Q2,Kymzora,0.5 mg,Abdominal pain,No,Recovering,45-64,F,62,No,Yes,No,Pharmacist
+KYM-10996,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Recovered,45-64,F,133,Unknown,No,No,Physician
+KYM-10997,2026-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovered,65+,M,39,Yes,Yes,No,Physician
+KYM-10998,2026-Q2,Kymzora,0.5 mg,Decreased appetite,No,Unknown,18-44,F,91,Yes,No,No,Consumer
+KYM-10999,2026-Q2,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,,Unknown,Unknown,Yes,Physician
+KYM-11000,2026-Q2,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,M,29,Unknown,No,No,Physician
+KYM-11001,2026-Q2,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,F,137,Unknown,No,No,Consumer
+KYM-11002,2026-Q2,Kymzora,1 mg,Injection site reaction,No,Unknown,18-44,M,142,No,Yes,Yes,Literature
+KYM-11003,2026-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,,Unknown,No,No,Consumer
+KYM-11004,2026-Q2,Kymzora,1 mg,Nausea,No,Recovering,45-64,M,,Unknown,Unknown,No,Physician
+KYM-11005,2026-Q2,Kymzora,1 mg,Hypoglycaemia,No,Unknown,65+,M,,No,Unknown,No,Literature
+KYM-11006,2026-Q2,Kymzora,0.5 mg,Abdominal pain,No,Recovered,45-64,F,77,No,Yes,Yes,Physician
+KYM-11007,2026-Q2,Kymzora,1 mg,Vomiting,Yes,Recovered,45-64,M,187,Unknown,Yes,No,Physician
+KYM-11008,2026-Q2,Kymzora,0.5 mg,Rash,No,Recovered,18-44,F,155,No,No,No,Pharmacist
+KYM-11009,2026-Q2,Kymzora,1 mg,Vomiting,No,Unknown,45-64,F,118,Unknown,No,No,Physician
+KYM-11010,2026-Q2,Kymzora,1 mg,Nausea,No,Recovering,18-44,M,44,No,No,Yes,Physician
+KYM-11011,2026-Q2,Kymzora,1 mg,Diarrhoea,No,Not recovered,18-44,F,84,No,Unknown,Yes,Physician
+KYM-11012,2026-Q2,Kymzora,1 mg,Injection site reaction,Yes,Not recovered,65+,M,38,Unknown,Yes,Yes,Physician
+KYM-11013,2026-Q2,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,,No,Unknown,Yes,Pharmacist
+KYM-11014,2026-Q2,Kymzora,1 mg,Decreased appetite,No,Unknown,45-64,M,60,Yes,No,No,Physician
+KYM-11015,2026-Q2,Kymzora,0.5 mg,Dyspepsia,No,Recovered,18-44,F,167,Unknown,Unknown,No,Consumer
+KYM-11016,2026-Q2,Kymzora,1 mg,Pancreatitis,Yes,Recovered,45-64,F,92,No,Unknown,No,Physician
+KYM-11017,2026-Q2,Kymzora,1 mg,Diarrhoea,Yes,Recovered,45-64,F,,Yes,No,Yes,Physician
+KYM-11018,2026-Q3,Kymzora,1 mg,Abdominal pain,No,Recovered,45-64,M,170,Unknown,Unknown,Yes,Pharmacist
+KYM-11019,2026-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,24,No,Yes,No,Consumer
+KYM-11020,2026-Q3,Kymzora,1 mg,Vomiting,Yes,Recovered,Unknown,M,,Unknown,No,No,Physician
+KYM-11021,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovered,45-64,M,,No,Yes,Yes,Physician
+KYM-11022,2026-Q3,Kymzora,0.5 mg,Nausea,No,Unknown,18-44,M,194,Unknown,No,No,Consumer
+KYM-11023,2026-Q3,Kymzora,1 mg,Fatigue,No,Recovering,18-44,F,107,Unknown,No,No,Physician
+KYM-11024,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,18-44,F,145,Unknown,Unknown,No,Physician
+KYM-11025,2026-Q3,Kymzora,1 mg,Vomiting,No,Recovering,45-64,F,143,Unknown,Yes,Yes,Literature
+KYM-11026,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Recovered,45-64,F,81,No,No,No,Consumer
+KYM-11027,2026-Q3,Kymzora,1 mg,Diarrhoea,Yes,Recovered,45-64,F,193,Unknown,Unknown,No,Physician
+KYM-11028,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovered,65+,F,,No,Yes,No,Consumer
+KYM-11029,2026-Q3,Kymzora,1 mg,Vomiting,No,Recovering,18-44,F,10,No,Yes,Yes,Physician
+KYM-11030,2026-Q3,Kymzora,1 mg,Nausea,No,Not recovered,65+,F,159,No,Yes,No,Consumer
+KYM-11031,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Recovered,65+,M,164,No,No,Yes,Consumer
+KYM-11032,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Recovered,45-64,F,170,No,No,No,Consumer
+KYM-11033,2026-Q3,Kymzora,1 mg,Constipation,No,Recovering,65+,F,,No,No,No,Physician
+KYM-11034,2026-Q3,Kymzora,0.5 mg,Headache,No,Recovered,65+,M,156,Unknown,No,No,Physician
+KYM-11035,2026-Q3,Kymzora,0.5 mg,Pancreatitis,Yes,Recovered,45-64,M,172,Unknown,Yes,Yes,Physician
+KYM-11036,2026-Q3,Kymzora,1 mg,Decreased appetite,Yes,Recovered,18-44,F,129,Unknown,Unknown,Yes,Pharmacist
+KYM-11037,2026-Q3,Kymzora,0.5 mg,Vomiting,No,Unknown,65+,M,157,Unknown,No,Yes,Literature
+KYM-11038,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,45-64,F,,No,No,No,Physician
+KYM-11039,2026-Q3,Kymzora,1 mg,Constipation,No,Recovering,45-64,M,99,No,Yes,No,Physician
+KYM-11040,2026-Q3,Kymzora,1 mg,Headache,No,Not recovered,45-64,M,77,Yes,No,No,Physician
+KYM-11041,2026-Q3,Kymzora,1 mg,Vomiting,No,Unknown,65+,F,60,No,Unknown,No,Physician
+KYM-11042,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovered,45-64,F,182,No,No,No,Physician
+KYM-11043,2026-Q3,Kymzora,1 mg,Pancreatitis,Yes,Recovered,18-44,M,,Yes,No,No,Physician
+KYM-11044,2026-Q3,Kymzora,1 mg,Nausea,No,Recovering,45-64,M,123,No,No,Yes,Physician
+KYM-11045,2026-Q3,Kymzora,1 mg,Headache,No,Recovering,45-64,F,56,Unknown,No,No,Physician
+KYM-11046,2026-Q3,Kymzora,0.5 mg,Fatigue,No,Recovered,18-44,M,62,No,Unknown,No,Physician
+KYM-11047,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,Unknown,M,,No,No,No,Consumer
+KYM-11048,2026-Q3,Kymzora,0.5 mg,Vomiting,No,Recovering,45-64,F,69,Yes,No,Yes,Consumer
+KYM-11049,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Recovered,65+,M,174,Unknown,No,No,Consumer
+KYM-11050,2026-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,F,136,No,Unknown,No,Physician
+KYM-11051,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Recovered,18-44,M,67,Unknown,Unknown,No,Consumer
+KYM-11052,2026-Q3,Kymzora,1 mg,Hypoglycaemia,No,Recovered,18-44,M,,Unknown,No,No,Consumer
+KYM-11053,2026-Q3,Kymzora,0.5 mg,Headache,No,Recovered,Unknown,M,158,Unknown,Unknown,Yes,Consumer
+KYM-11054,2026-Q3,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,45-64,F,184,Unknown,No,Yes,Pharmacist
+KYM-11055,2026-Q3,Kymzora,1 mg,Rash,No,Recovered,65+,M,166,No,No,No,Physician
+KYM-11056,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,4,Unknown,Yes,No,Consumer
+KYM-11057,2026-Q3,Kymzora,1 mg,Dyspepsia,No,Recovered,65+,F,,Yes,Unknown,Yes,Physician
+KYM-11058,2026-Q3,Kymzora,0.5 mg,Injection site reaction,No,Unknown,45-64,M,107,Unknown,Unknown,No,Pharmacist
+KYM-11059,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,65+,M,122,No,Unknown,Yes,Consumer
+KYM-11060,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,65+,F,190,Unknown,No,No,Consumer
+KYM-11061,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Unknown,45-64,F,,Unknown,No,No,Physician
+KYM-11062,2026-Q3,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,45-64,F,188,Unknown,No,No,Physician
+KYM-11063,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,F,28,Unknown,No,No,Consumer
+KYM-11064,2026-Q3,Kymzora,1 mg,Vomiting,No,Recovering,65+,F,,No,No,No,Physician
+KYM-11065,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovered,65+,F,,Unknown,Unknown,No,Physician
+KYM-11066,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,Unknown,F,109,No,No,No,Physician
+KYM-11067,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Unknown,Unknown,M,,Unknown,Yes,No,Consumer
+KYM-11068,2026-Q3,Kymzora,1 mg,Abdominal pain,No,Unknown,45-64,F,149,No,No,Yes,Consumer
+KYM-11069,2026-Q3,Kymzora,1 mg,Constipation,No,Recovered,18-44,M,124,No,No,No,Consumer
+KYM-11070,2026-Q3,Kymzora,0.5 mg,Injection site reaction,No,Not recovered,45-64,M,121,Unknown,No,Yes,Physician
+KYM-11071,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,M,91,No,No,No,Literature
+KYM-11072,2026-Q3,Kymzora,1 mg,Hypoglycaemia,No,Recovering,65+,M,86,No,No,No,Consumer
+KYM-11073,2026-Q3,Kymzora,1 mg,Diarrhoea,Yes,Recovered,45-64,M,121,Unknown,No,No,Pharmacist
+KYM-11074,2026-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,F,,No,Yes,Yes,Physician
+KYM-11075,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Recovered,18-44,F,,Unknown,No,Yes,Consumer
+KYM-11076,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovering,65+,M,16,Unknown,Yes,Yes,Literature
+KYM-11077,2026-Q3,Kymzora,1 mg,Rash,No,Recovering,45-64,F,96,No,Unknown,No,Consumer
+KYM-11078,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,18-44,F,134,No,No,No,Consumer
+KYM-11079,2026-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovering,45-64,M,,Unknown,Yes,No,Physician
+KYM-11080,2026-Q3,Kymzora,0.5 mg,Decreased appetite,No,Recovered,18-44,F,170,No,Yes,No,Physician
+KYM-11081,2026-Q3,Kymzora,0.5 mg,Constipation,No,Recovered,45-64,F,126,No,No,No,Physician
+KYM-11082,2026-Q3,Kymzora,0.5 mg,Nausea,Yes,Recovered,45-64,M,111,Unknown,No,No,Physician
+KYM-11083,2026-Q3,Kymzora,1 mg,Fatigue,No,Unknown,18-44,M,89,Unknown,Yes,No,Physician
+KYM-11084,2026-Q3,Kymzora,0.5 mg,Constipation,No,Recovered,Unknown,M,120,No,No,No,Physician
+KYM-11085,2026-Q3,Kymzora,0.5 mg,Decreased appetite,No,Recovered,65+,F,64,No,Yes,Yes,Physician
+KYM-11086,2026-Q3,Kymzora,1 mg,Abdominal pain,No,Unknown,18-44,F,77,No,No,No,Physician
+KYM-11087,2026-Q3,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,M,160,No,No,Yes,Consumer
+KYM-11088,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,,No,Yes,Yes,Pharmacist
+KYM-11089,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Unknown,45-64,F,178,Unknown,Yes,No,Physician
+KYM-11090,2026-Q3,Kymzora,0.5 mg,Headache,No,Recovered,45-64,F,199,No,No,No,Consumer
+KYM-11091,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovering,45-64,F,191,Unknown,No,Yes,Physician
+KYM-11092,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Unknown,65+,M,,Yes,Unknown,Yes,Physician
+KYM-11093,2026-Q3,Kymzora,1 mg,Nausea,No,Unknown,45-64,M,190,No,Yes,Yes,Literature
+KYM-11094,2026-Q3,Kymzora,0.5 mg,Abdominal pain,No,Recovering,18-44,M,182,Unknown,Unknown,No,Literature
+KYM-11095,2026-Q3,Kymzora,1 mg,Vomiting,No,Recovering,65+,M,26,Unknown,No,Yes,Physician
+KYM-11096,2026-Q3,Kymzora,0.5 mg,Fatigue,No,Unknown,18-44,F,105,No,Unknown,No,Pharmacist
+KYM-11097,2026-Q3,Kymzora,0.5 mg,Abdominal pain,No,Not recovered,18-44,F,,No,No,No,Consumer
+KYM-11098,2026-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovering,45-64,M,65,Unknown,No,Yes,Consumer
+KYM-11099,2026-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovered,45-64,F,182,No,Yes,No,Physician
+KYM-11100,2026-Q3,Kymzora,0.5 mg,Decreased appetite,No,Recovering,65+,F,174,No,No,No,Physician
+KYM-11101,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Not recovered,18-44,F,126,Unknown,No,No,Physician
+KYM-11102,2026-Q3,Kymzora,1 mg,Headache,No,Unknown,65+,F,144,Unknown,No,Yes,Literature
+KYM-11103,2026-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,F,108,No,No,No,Pharmacist
+KYM-11104,2026-Q3,Kymzora,1 mg,Rash,No,Recovered,65+,F,,Unknown,No,No,Pharmacist
+KYM-11105,2026-Q3,Kymzora,0.5 mg,Injection site reaction,No,Unknown,65+,M,139,Unknown,Yes,No,Pharmacist
+KYM-11106,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovered,65+,M,176,No,No,No,Pharmacist
+KYM-11107,2026-Q3,Kymzora,1 mg,Constipation,No,Unknown,45-64,F,150,Unknown,No,Yes,Consumer
+KYM-11108,2026-Q3,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,65+,F,,No,No,No,Physician
+KYM-11109,2026-Q3,Kymzora,1 mg,Diarrhoea,Yes,Unknown,65+,F,25,No,Yes,Yes,Consumer
+KYM-11110,2026-Q3,Kymzora,1 mg,Vomiting,No,Unknown,65+,M,66,No,No,No,Physician
+KYM-11111,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,M,93,No,No,Yes,Physician
+KYM-11112,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,F,196,No,No,No,Consumer
+KYM-11113,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Unknown,18-44,F,149,No,No,No,Pharmacist
+KYM-11114,2026-Q3,Kymzora,1 mg,Nausea,No,Recovering,65+,M,,Unknown,No,Yes,Literature
+KYM-11115,2026-Q3,Kymzora,1 mg,Fatigue,No,Recovering,45-64,M,8,No,Yes,No,Consumer
+KYM-11116,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,65+,F,132,No,No,No,Consumer
+KYM-11117,2026-Q3,Kymzora,1 mg,Dyspepsia,No,Not recovered,65+,M,162,Unknown,No,Yes,Consumer
+KYM-11118,2026-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovering,45-64,M,57,No,No,No,Consumer
+KYM-11119,2026-Q3,Kymzora,1 mg,Headache,No,Recovering,65+,M,76,Unknown,Yes,No,Consumer
+KYM-11120,2026-Q3,Kymzora,1 mg,Vomiting,No,Recovered,18-44,M,151,No,Unknown,No,Pharmacist
+KYM-11121,2026-Q3,Kymzora,0.5 mg,Hypoglycaemia,No,Recovered,18-44,F,156,Unknown,No,No,Physician
+KYM-11122,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,86,Unknown,Unknown,No,Consumer
+KYM-11123,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,F,114,No,No,Yes,Consumer
+KYM-11124,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,Unknown,F,,No,No,No,Consumer
+KYM-11125,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Recovering,65+,F,79,No,Yes,Yes,Consumer
+KYM-11126,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Unknown,65+,F,68,Unknown,No,No,Physician
+KYM-11127,2026-Q3,Kymzora,1 mg,Vomiting,No,Recovered,45-64,F,,Unknown,No,No,Pharmacist
+KYM-11128,2026-Q3,Kymzora,1 mg,Headache,No,Recovered,45-64,M,,No,Yes,No,Physician
+KYM-11129,2026-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovering,65+,M,11,Unknown,Unknown,No,Consumer
+KYM-11130,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,45-64,M,,Unknown,Unknown,No,Literature
+KYM-11131,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Unknown,45-64,M,191,Yes,No,No,Physician
+KYM-11132,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Not recovered,65+,F,141,No,Yes,No,Pharmacist
+KYM-11133,2026-Q3,Kymzora,0.5 mg,Rash,No,Recovered,18-44,M,124,Unknown,No,No,Physician
+KYM-11134,2026-Q3,Kymzora,1 mg,Constipation,Yes,Recovered,18-44,F,102,No,Yes,No,Physician
+KYM-11135,2026-Q3,Kymzora,0.5 mg,Injection site reaction,No,Recovered,18-44,M,7,No,No,No,Physician
+KYM-11136,2026-Q3,Kymzora,0.5 mg,Constipation,Yes,Recovered,18-44,F,,No,Unknown,Yes,Physician
+KYM-11137,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Unknown,45-64,F,,Unknown,Unknown,Yes,Physician
+KYM-11138,2026-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,45-64,F,12,No,Yes,No,Physician
+KYM-11139,2026-Q3,Kymzora,0.5 mg,Injection site reaction,No,Unknown,45-64,M,,Unknown,Unknown,No,Consumer
+KYM-11140,2026-Q3,Kymzora,0.5 mg,Fatigue,No,Not recovered,18-44,F,99,Yes,No,Yes,Consumer
+KYM-11141,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Recovered,45-64,F,48,No,No,No,Literature
+KYM-11142,2026-Q3,Kymzora,1 mg,Nausea,No,Recovering,65+,F,3,No,No,Yes,Consumer
+KYM-11143,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Not recovered,45-64,F,147,No,Yes,No,Physician
+KYM-11144,2026-Q3,Kymzora,0.5 mg,Hypoglycaemia,No,Recovering,18-44,M,159,No,Unknown,Yes,Consumer
+KYM-11145,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,65+,M,117,No,No,No,Physician
+KYM-11146,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Unknown,18-44,M,,Unknown,Yes,Yes,Literature
+KYM-11147,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Recovered,65+,F,162,No,Yes,Yes,Pharmacist
+KYM-11148,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Unknown,18-44,F,50,Unknown,Yes,No,Pharmacist
+KYM-11149,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,185,No,No,No,Physician
+KYM-11150,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovering,18-44,M,18,Yes,No,No,Physician
+KYM-11151,2026-Q3,Kymzora,1 mg,Headache,No,Recovered,45-64,F,,Yes,No,No,Consumer
+KYM-11152,2026-Q3,Kymzora,0.5 mg,Pancreatitis,Yes,Recovered,65+,F,175,Yes,No,Yes,Consumer
+KYM-11153,2026-Q3,Kymzora,1 mg,Constipation,No,Unknown,65+,M,,Unknown,No,Yes,Physician
+KYM-11154,2026-Q3,Kymzora,1 mg,Decreased appetite,Yes,Recovering,45-64,F,45,No,No,Yes,Physician
+KYM-11155,2026-Q3,Kymzora,1 mg,Constipation,No,Recovering,45-64,F,172,Unknown,No,Yes,Physician
+KYM-11156,2026-Q3,Kymzora,0.5 mg,Headache,No,Not recovered,45-64,M,,Unknown,No,No,Pharmacist
+KYM-11157,2026-Q3,Kymzora,0.5 mg,Constipation,No,Not recovered,45-64,M,50,Unknown,Yes,Yes,Consumer
+KYM-11158,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Unknown,45-64,F,,Yes,No,No,Physician
+KYM-11159,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Not recovered,45-64,M,48,Yes,Unknown,No,Physician
+KYM-11160,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,45-64,M,,No,No,No,Physician
+KYM-11161,2026-Q3,Kymzora,1 mg,Constipation,No,Unknown,45-64,F,89,No,No,No,Physician
+KYM-11162,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Unknown,65+,F,152,No,Unknown,No,Physician
+KYM-11163,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,M,24,Unknown,No,Yes,Pharmacist
+KYM-11164,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,65+,M,159,No,No,Yes,Pharmacist
+KYM-11165,2026-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,M,,No,No,Yes,Physician
+KYM-11166,2026-Q3,Kymzora,0.5 mg,Injection site reaction,No,Not recovered,45-64,M,,Unknown,No,No,Physician
+KYM-11167,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Unknown,45-64,M,84,No,No,No,Physician
+KYM-11168,2026-Q3,Kymzora,0.5 mg,Constipation,No,Not recovered,45-64,M,193,Unknown,No,No,Physician
+KYM-11169,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Recovering,18-44,M,78,No,Unknown,Yes,Consumer
+KYM-11170,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,,Yes,No,No,Consumer
+KYM-11171,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,123,No,No,No,Consumer
+KYM-11172,2026-Q3,Kymzora,1 mg,Abdominal pain,No,Not recovered,65+,F,,No,No,No,Consumer
+KYM-11173,2026-Q3,Kymzora,0.5 mg,Constipation,No,Unknown,45-64,M,,Yes,Unknown,Yes,Literature
+KYM-11174,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,M,20,Unknown,Yes,No,Physician
+KYM-11175,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Unknown,45-64,M,95,Unknown,No,No,Consumer
+KYM-11176,2026-Q3,Kymzora,0.5 mg,Nausea,Yes,Recovered,45-64,M,,No,No,No,Pharmacist
+KYM-11177,2026-Q3,Kymzora,1 mg,Abdominal pain,No,Recovering,65+,M,195,Unknown,Yes,No,Physician
+KYM-11178,2026-Q3,Kymzora,0.5 mg,Fatigue,No,Recovering,18-44,F,148,Unknown,No,No,Physician
+KYM-11179,2026-Q3,Kymzora,1 mg,Pancreatitis,Yes,Recovering,45-64,F,32,Unknown,No,No,Consumer
+KYM-11180,2026-Q3,Kymzora,1 mg,Vomiting,No,Recovering,45-64,F,,No,No,No,Literature
+KYM-11181,2026-Q3,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,F,,No,No,No,Physician
+KYM-11182,2026-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,48,Unknown,No,No,Consumer
+KYM-11183,2026-Q3,Kymzora,0.5 mg,Fatigue,No,Recovered,45-64,F,,No,No,No,Consumer
+KYM-11184,2026-Q3,Kymzora,0.5 mg,Dyspepsia,Yes,Not recovered,65+,F,23,No,No,Yes,Physician
+KYM-11185,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Unknown,45-64,F,126,Unknown,No,Yes,Physician
+KYM-11186,2026-Q3,Kymzora,0.5 mg,Nausea,No,Unknown,18-44,M,22,Unknown,No,No,Physician
+KYM-11187,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Unknown,65+,M,70,No,Yes,No,Physician
+KYM-11188,2026-Q3,Kymzora,1 mg,Headache,No,Recovered,65+,F,60,No,No,No,Physician
+KYM-11189,2026-Q3,Kymzora,1 mg,Dyspepsia,No,Unknown,18-44,F,,Unknown,No,No,Physician
+KYM-11190,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,65+,M,55,Yes,No,Yes,Consumer
+KYM-11191,2026-Q3,Kymzora,1 mg,Rash,No,Not recovered,45-64,M,,No,Yes,No,Pharmacist
+KYM-11192,2026-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,,Unknown,Yes,No,Physician
+KYM-11193,2026-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovering,45-64,M,58,No,Yes,Yes,Physician
+KYM-11194,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovered,45-64,M,117,No,Yes,Yes,Physician
+KYM-11195,2026-Q3,Kymzora,1 mg,Hypoglycaemia,No,Unknown,65+,M,118,No,Unknown,No,Pharmacist
+KYM-11196,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Recovering,65+,F,13,No,No,Yes,Consumer
+KYM-11197,2026-Q3,Kymzora,1 mg,Decreased appetite,No,Unknown,45-64,M,71,Unknown,Yes,No,Physician
+KYM-11198,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,18-44,M,151,No,Unknown,No,Physician
+KYM-11199,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Recovered,18-44,F,121,Unknown,No,No,Pharmacist
+KYM-11200,2026-Q3,Kymzora,0.5 mg,Diarrhoea,Yes,Recovered,45-64,M,,Unknown,Yes,Yes,Physician
+KYM-11201,2026-Q3,Kymzora,0.5 mg,Abdominal pain,No,Recovering,18-44,M,86,Unknown,No,Yes,Consumer
+KYM-11202,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,77,No,Yes,No,Physician
+KYM-11203,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,18-44,M,,Unknown,No,No,Physician
+KYM-11204,2026-Q3,Kymzora,1 mg,Constipation,No,Recovering,65+,F,200,Unknown,No,No,Physician
+KYM-11205,2026-Q3,Kymzora,0.5 mg,Rash,No,Recovering,45-64,F,44,No,No,Yes,Consumer
+KYM-11206,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,45-64,M,166,Unknown,No,No,Physician
+KYM-11207,2026-Q3,Kymzora,1 mg,Abdominal pain,No,Recovered,45-64,F,,Unknown,No,No,Physician
+KYM-11208,2026-Q3,Kymzora,0.5 mg,Nausea,No,Unknown,45-64,M,68,Unknown,No,Yes,Consumer
+KYM-11209,2026-Q3,Kymzora,1 mg,Nausea,No,Unknown,18-44,F,78,No,No,Yes,Physician
+KYM-11210,2026-Q3,Kymzora,1 mg,Decreased appetite,Yes,Unknown,45-64,F,87,Unknown,Unknown,No,Literature
+KYM-11211,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Unknown,45-64,F,19,Unknown,No,No,Consumer
+KYM-11212,2026-Q3,Kymzora,0.5 mg,Dyspepsia,No,Unknown,45-64,M,185,No,No,No,Physician
+KYM-11213,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovered,65+,M,,No,Yes,No,Consumer
+KYM-11214,2026-Q3,Kymzora,0.5 mg,Vomiting,No,Recovered,65+,M,,No,No,Yes,Pharmacist
+KYM-11215,2026-Q3,Kymzora,1 mg,Injection site reaction,No,Recovered,18-44,F,78,No,No,No,Physician
+KYM-11216,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovering,45-64,M,81,No,Yes,Yes,Literature
+KYM-11217,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,18-44,F,159,Unknown,Yes,No,Consumer
+KYM-11218,2026-Q3,Kymzora,1 mg,Fatigue,No,Recovering,45-64,M,184,No,No,No,Consumer
+KYM-11219,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovering,65+,M,,Unknown,No,No,Consumer
+KYM-11220,2026-Q3,Kymzora,1 mg,Vomiting,No,Recovered,65+,M,,Unknown,No,No,Pharmacist
+KYM-11221,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovered,45-64,F,97,No,No,No,Physician
+KYM-11222,2026-Q3,Kymzora,0.5 mg,Vomiting,No,Recovering,18-44,F,58,No,No,No,Pharmacist
+KYM-11223,2026-Q3,Kymzora,1 mg,Constipation,No,Not recovered,45-64,F,,Unknown,Yes,No,Physician
+KYM-11224,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,F,,No,No,Yes,Pharmacist
+KYM-11225,2026-Q3,Kymzora,1 mg,Headache,No,Recovered,Unknown,F,74,Unknown,Unknown,Yes,Pharmacist
+KYM-11226,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,M,89,Unknown,No,No,Physician
+KYM-11227,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovered,Unknown,M,102,Unknown,Unknown,No,Physician
+KYM-11228,2026-Q3,Kymzora,0.5 mg,Dyspepsia,No,Recovered,45-64,F,130,Unknown,Yes,Yes,Consumer
+KYM-11229,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,F,115,No,Unknown,No,Physician
+KYM-11230,2026-Q3,Kymzora,0.5 mg,Fatigue,No,Not recovered,65+,F,114,No,No,No,Consumer
+KYM-11231,2026-Q3,Kymzora,1 mg,Fatigue,No,Recovered,65+,M,153,Unknown,No,Yes,Consumer
+KYM-11232,2026-Q3,Kymzora,1 mg,Abdominal pain,Yes,Recovered,45-64,M,81,Unknown,Yes,Yes,Consumer
+KYM-11233,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,65+,M,17,Unknown,No,Yes,Consumer
+KYM-11234,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovered,18-44,M,71,Unknown,No,Yes,Literature
+KYM-11235,2026-Q3,Kymzora,1 mg,Pancreatitis,Yes,Unknown,65+,M,59,Yes,Yes,No,Pharmacist
+KYM-11236,2026-Q3,Kymzora,1 mg,Hypoglycaemia,No,Recovered,18-44,M,103,No,Unknown,No,Consumer
+KYM-11237,2026-Q3,Kymzora,0.5 mg,Decreased appetite,No,Not recovered,45-64,M,16,No,Unknown,Yes,Pharmacist
+KYM-11238,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,18-44,M,49,No,No,Yes,Pharmacist
+KYM-11239,2026-Q3,Kymzora,1 mg,Vomiting,No,Recovering,45-64,F,,Unknown,Yes,No,Pharmacist
+KYM-11240,2026-Q3,Kymzora,1 mg,Headache,No,Recovering,45-64,M,,Unknown,Yes,Yes,Physician
+KYM-11241,2026-Q3,Kymzora,0.5 mg,Hypoglycaemia,No,Unknown,65+,M,114,Unknown,No,No,Consumer
+KYM-11242,2026-Q3,Kymzora,1 mg,Headache,No,Recovering,18-44,M,,Yes,Yes,Yes,Physician
+KYM-11243,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,170,Unknown,No,Yes,Physician
+KYM-11244,2026-Q3,Kymzora,0.5 mg,Decreased appetite,No,Unknown,65+,M,166,No,No,No,Physician
+KYM-11245,2026-Q3,Kymzora,0.5 mg,Nausea,No,Not recovered,45-64,F,67,Unknown,No,No,Consumer
+KYM-11246,2026-Q3,Kymzora,1 mg,Hypoglycaemia,No,Unknown,Unknown,M,132,Unknown,Unknown,No,Pharmacist
+KYM-11247,2026-Q3,Kymzora,1 mg,Constipation,No,Unknown,45-64,M,110,Unknown,No,Yes,Physician
+KYM-11248,2026-Q3,Kymzora,0.5 mg,Decreased appetite,No,Recovered,45-64,M,82,Unknown,Yes,No,Physician
+KYM-11249,2026-Q3,Kymzora,0.5 mg,Diarrhoea,No,Recovered,45-64,M,4,No,Yes,No,Physician
+KYM-11250,2026-Q3,Kymzora,0.5 mg,Nausea,No,Recovering,45-64,M,73,Unknown,No,No,Physician
+KYM-11251,2026-Q3,Kymzora,1 mg,Vomiting,No,Recovered,18-44,M,69,Unknown,Yes,Yes,Consumer
+KYM-11252,2026-Q3,Kymzora,1 mg,Nausea,No,Unknown,18-44,F,77,Unknown,No,Yes,Physician
+KYM-11253,2026-Q3,Kymzora,1 mg,Diarrhoea,No,Recovering,45-64,F,200,Unknown,Unknown,No,Physician
+KYM-11254,2026-Q3,Kymzora,0.5 mg,Constipation,Yes,Recovered,45-64,F,,Unknown,No,Yes,Physician
+KYM-11255,2026-Q3,Kymzora,1 mg,Vomiting,No,Recovering,45-64,M,115,No,Unknown,Yes,Consumer
+KYM-11256,2026-Q3,Kymzora,0.5 mg,Headache,No,Recovered,65+,M,19,No,Yes,Yes,Physician
+KYM-11257,2026-Q3,Kymzora,0.5 mg,Abdominal pain,No,Not recovered,18-44,F,89,No,No,Yes,Physician
+KYM-11258,2026-Q3,Kymzora,1 mg,Headache,No,Recovering,45-64,F,61,Unknown,No,No,Physician
+KYM-11259,2026-Q3,Kymzora,0.5 mg,Nausea,No,Unknown,65+,M,34,Unknown,Unknown,Yes,Physician
+KYM-11260,2026-Q3,Kymzora,1 mg,Vomiting,No,Recovered,45-64,M,167,Unknown,No,Yes,Pharmacist
+KYM-11261,2026-Q3,Kymzora,0.5 mg,Headache,Yes,Recovered,45-64,F,169,No,Unknown,No,Consumer
+KYM-11262,2026-Q3,Kymzora,0.5 mg,Fatigue,No,Recovered,45-64,F,178,Unknown,No,No,Consumer
+KYM-11263,2026-Q3,Kymzora,1 mg,Nausea,No,Recovered,45-64,M,42,No,No,Yes,Consumer
+KYM-11264,2026-Q3,Kymzora,1 mg,Nausea,No,Recovering,65+,M,88,Unknown,No,No,Physician

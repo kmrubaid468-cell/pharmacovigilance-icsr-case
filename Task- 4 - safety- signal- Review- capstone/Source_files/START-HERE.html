@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Safety Signal Review Capstone - EdVyro project pack</title>
+<style>
+:root{--ink:#20152b;--copy:#4f5869;--accent:#6d28d9;--soft:#f4effc;--line:#e4dcef}
+*{box-sizing:border-box}
+body{margin:0;background:#faf8fd;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{width:min(860px,calc(100% - 28px));margin:28px auto 56px}
+header{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+header svg{width:46px;height:46px;flex:none}
+header span{font-weight:800;color:#4c1d95;letter-spacing:.01em}
+article{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,5vw,42px)}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.08;margin:8px 0 12px;text-wrap:balance}
+h2{font-size:1.2rem;margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+p,li,td{color:var(--copy)}
+strong{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chips span{padding:6px 11px;border-radius:999px;background:var(--soft);color:#4c1d95;font-weight:700;font-size:.85rem}
+.brief{background:var(--soft);border-radius:16px;padding:4px 20px;border-left:4px solid var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:38%;word-break:break-word}
+code{font:600 .86rem ui-monospace,Consolas,monospace;color:#3b0764}
+ol,ul{padding-left:22px} li{margin:6px 0}
+.checklist li::marker{content:"\2610  ";color:var(--accent)}
+.submit{border:2px solid var(--accent);border-radius:16px;padding:6px 20px}
+footer{margin-top:22px;font-size:.85rem;color:#6b7280}
+footer a,article a{color:var(--accent)}
+@media print{body{background:#fff}main{width:100%;margin:0}article{border:0;padding:0}h2{break-after:avoid}}
+</style></head>
+<body><main>
+<header><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="#1364d8"><path d="M12.052 1.25h-.104c-.899 0-1.648 0-2.242.08c-.628.084-1.195.27-1.65.725c-.456.456-.642 1.023-.726 1.65c-.08.595-.08 1.345-.08 2.243v.078q.684-.021 1.5-.024V6c0-.964.002-1.612.067-2.095c.062-.461.169-.659.3-.789s.327-.237.788-.3c.483-.064 1.131-.066 2.095-.066s1.612.002 2.095.067c.461.062.659.169.789.3s.237.327.3.788c.064.483.066 1.131.066 2.095v.002a55 55 0 0 1 1.5.024v-.078c0-.898 0-1.648-.08-2.242c-.084-.628-.27-1.195-.726-1.65c-.455-.456-1.022-.642-1.65-.726c-.594-.08-1.344-.08-2.242-.08"/><path fill-rule="evenodd" d="M2 14c0-3.771 0-5.657 1.172-6.828S6.229 6 10 6h4c3.771 0 5.657 0 6.828 1.172S22 10.229 22 14s0 5.657-1.172 6.828S17.771 22 14 22h-4c-3.771 0-5.657 0-6.828-1.172S2 17.771 2 14m10.75-1.5a.75.75 0 0 0-1.5 0v.75h-.75a.75.75 0 0 0 0 1.5h.75v.75a.75.75 0 0 0 1.5 0v-.75h.75a.75.75 0 0 0 0-1.5h-.75z" clip-rule="evenodd" opacity=".5"/><path fill-rule="evenodd" d="M12 18a4 4 0 1 0 0-8a4 4 0 0 0 0 8m.75-5.5a.75.75 0 0 0-1.5 0v.75h-.75a.75.75 0 0 0 0 1.5h.75v.75a.75.75 0 0 0 1.5 0v-.75h.75a.75.75 0 0 0 0-1.5h-.75z" clip-rule="evenodd"/></g></svg>
+<span>EdVyro project pack</span></header>
+<article>
+<div class="eyebrow">Pharmacovigilance &middot; Task 4</div>
+<h1>Safety Signal Review Capstone</h1>
+<p>Review a small aggregate safety dataset and prepare a professional signal-assessment briefing.</p>
+<div class="chips"><span>Beginner-friendly</span><span>3–4 hours</span><span>7 files</span><span>Pack 2026.12</span></div>
+<h2>The brief</h2>
+<div class="brief"><p>The safety committee at <strong>Aranya Therapeutics</strong> (fictional) has asked for a review of pancreatitis reports with Kymzora, a once-weekly diabetes injection whose use has grown fast and whose higher dose arrived this year.</p><p>Summarise the case series, check rates and disproportionality, weigh alternative explanations honestly, and propose follow-up questions and risk-minimisation options. Present it in five slides.</p></div>
+<h2>What is in this pack</h2>
+<table><tr><td><code>data/kymzora_case_listing.csv</code></td><td>Line listing of 1,264 Kymzora reports over eight quarters (fictional).</td></tr><tr><td><code>data/exposure_by_quarter.csv</code></td><td>Estimated use of Kymzora per quarter, to turn counts into reporting rates.</td></tr><tr><td><code>data/database_counts.csv</code></td><td>Counts from a (fictional) national spontaneous-report database, for a disproportionality check.</td></tr><tr><td><code>background_note.pdf</code></td><td>One-page background: launch, dose change, a news story and what is known.</td></tr><tr><td><code>disproportionality.xlsx</code></td><td>PRR/ROR calculator with confidence limits and chi-square, and a reporting-rate table by quarter.</td></tr><tr><td><code>signal_assessment_template.docx</code></td><td>Report template in the usual signal-assessment order.</td></tr><tr><td><code>slides_outline.md</code></td><td>Outline for the five-slide presentation.</td></tr></table>
+<h2>Start here: your first hour</h2>
+<ol><li>Read <code>background_note.pdf</code>: launch, dose change and the news story matter for interpretation.</li><li>Summarise pancreatitis cases by quarter, dose, seriousness, outcome and risk factors.</li><li>Turn counts into reports per 10,000 patient-years with <code>exposure_by_quarter.csv</code>.</li><li>Fill the 2x2 table in <code>disproportionality.xlsx</code> from <code>database_counts.csv</code>.</li><li>Write the assessment, then build the five slides.</li></ol>
+<h2>Passing checklist</h2>
+<p>The reviewer checks each of these. Tick them off before you submit.</p>
+<ul class="checklist"><li>Summarize case counts, seriousness, outcomes, and reporting trends.</li><li>Identify one potential signal and relevant alternative explanations.</li><li>Propose follow-up evidence and risk-minimization questions.</li><li>Put your work and a short explanation in one public or view-only link.</li></ul>
+<h2>What strong work looks like</h2>
+<ul><li>Counts are turned into rates using exposure.</li><li>Dose analysed separately (0.5 mg vs 1 mg).</li><li>Alternative explanations (growth, news story, gallstones, alcohol) weighed, not ignored.</li><li>Conclusion proportionate: a signal needing further evaluation, not proof.</li><li>Specific follow-up questions and risk-minimisation ideas.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li>Reading the rising count as rising risk without dividing by use.</li><li>Blaming the news story for everything.</li><li>Ignoring cases without gallstones.</li><li>Concluding causation from a PRR.</li></ul>
+<h2>Free tools that work for this task</h2><p>Excel or Google Sheets, Python with pandas, Google Slides or PowerPoint.</p>
+<h2>What to submit</h2>
+<div class="submit"><p><strong>Deliverable:</strong> Signal assessment report and five-slide safety review presentation.</p><p>Submit one public or view-only link. Put supporting files in the same repository, folder, or project page so one link is enough.</p>
+<p>Videos go on Google Drive shared as &ldquo;Anyone with the link&rdquo;. YouTube links are not accepted.</p></div>
+<footer><p>Every person, company, product and number in this pack is fictional and made by EdVyro for practice.
+You may use these files in your submission and your portfolio. Online guide for this task:
+<a href="https://edvyro.in/datasets/task-kits/pharmacovigilance-task-4.html">https://edvyro.in/datasets/task-kits/pharmacovigilance-task-4.html</a></p><p>Track icon: Solar Icons by 480 Design, CC BY 4.0.</p></footer>
+</article></main></body></html>
